@@ -1,0 +1,8 @@
+{
+  "name": "english-app-devtest",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}

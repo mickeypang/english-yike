@@ -1,0 +1,53 @@
+id: trd-08
+cat: trd
+kind: 对话
+title: Arranging Shipment
+title_zh: 安排发货
+scene: 货快备好了，买方指定的货运代理联系 Sarah 安排订舱和送货。
+roles: A=货运代理, B=卖家 Sarah
+voice: A=am_michael, B=af_heart
+
+== text
+A: Hello, I'm calling from the freight forwarder appointed by your customer in Kenya.
+你好，我是你们肯尼亚客户指定的货运代理。
+
+B: Hello. The first 400 units will be ready on April 18. When is the next vessel to Mombasa?
+你好。首批 400 台 4 月 18 日可以备好。下一班去蒙巴萨的船是什么时候？
+
+A: There is one leaving Shenzhen on April 24. The cut-off date for cargo is April 21.
+有一班 4 月 24 日从深圳开船。货物的截关日是 4 月 21 日。
+
+B: That works. It's 40 cartons on 2 pallets, about 600 kilograms in total.
+可以。一共 40 箱，打 2 个托盘，总重大约 600 公斤。
+
+A: That's much less than a full container, so it will go as LCL cargo.
+这远远不够一个整柜，所以要走拼箱。
+
+B: Fine. Where should we deliver the goods?
+好的。我们应该把货送到哪里？
+
+A: To our warehouse in Yantian. I'll email you the shipping order with the address.
+送到我们在盐田的仓库。我会把带有地址的入仓单用邮件发给你。
+
+B: And who handles the export customs declaration?
+那出口报关由谁负责？
+
+A: You do, since the terms are FOB. Please send us the packing list and commercial invoice by April 19.
+由你们负责，因为贸易条款是 FOB。请在 4 月 19 日之前把装箱单和商业发票发给我们。
+
+== terms
+freight forwarder = 货运代理（货代）
+appoint | appointed = 指定；委派
+vessel = 船；船只
+cut-off date = 截关日；截货日
+cargo = 货物
+carton | cartons = 纸箱
+pallet | pallets = 托盘
+in total = 总共
+full container = 整柜
+LCL = 拼箱（不足一整柜的货物）
+deliver = 送货；交付
+shipping order = 订舱单；入仓单（S/O）
+customs declaration = 报关
+packing list = 装箱单
+commercial invoice = 商业发票

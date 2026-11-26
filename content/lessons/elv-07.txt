@@ -1,0 +1,52 @@
+id: elv-07
+cat: elv
+kind: 作业规程
+title: Monthly Equipment Room Inspection
+title_zh: 机房月度巡检
+scene: 维保团队的机房例行巡检规程。
+voice: af_heart
+
+== text
+We carry out a routine inspection of the equipment room on the first Monday of every month.
+我们在每月的第一个星期一对机房进行例行巡检。
+
+First, check the temperature and humidity. The room should stay between 18 and 27 degrees.
+首先，检查温度和湿度。室内温度应保持在 18 到 27 度之间。
+
+Look at the indicator lights on the switches and servers. A red or orange light usually means a fault.
+查看交换机和服务器上的指示灯。红灯或橙灯通常表示有故障。
+
+Check the UPS display and make sure the batteries are fully charged.
+查看 UPS 的显示屏，确认电池已充满电。
+
+If the client agrees, test the UPS by switching off the mains power for a few minutes.
+如果客户同意，把市电断开几分钟来测试 UPS。
+
+Make sure all cables are labeled and no patch cords are hanging loose.
+确认所有线缆都贴有标签，没有松垂的跳线。
+
+Clean the dust from the air filters, because dust causes equipment to overheat.
+清理空气滤网上的灰尘，因为灰尘会导致设备过热。
+
+Check that the grounding wire of each rack is firmly connected.
+检查每个机柜的接地线是否连接牢固。
+
+Record everything on the inspection checklist and ask the client to sign it.
+把所有情况记录在巡检清单上，并请客户签字。
+
+== terms
+carry out = 执行；开展
+routine inspection = 例行巡检
+temperature = 温度
+humidity = 湿度
+indicator light | indicator lights = 指示灯
+server | servers = 服务器
+UPS = 不间断电源
+battery | batteries = 电池
+fully charged = 充满电的
+mains power = 市电
+air filter | air filters = 空气滤网
+overheat = 过热
+grounding wire = 接地线
+firmly = 牢固地
+inspection checklist = 巡检清单

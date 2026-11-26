@@ -1,0 +1,54 @@
+id: trd-05
+cat: trd
+kind: 对话
+title: Payment Terms
+title_zh: 付款方式
+scene: 样品通过测试后，双方商定付款方式。
+roles: A=买家 James, B=卖家 Sarah
+voice: A=bm_george, B=af_heart
+
+== text
+A: The samples work well. Now let's talk about the payment terms. What do you usually accept?
+样品效果很好。现在我们谈谈付款方式吧。你们通常接受哪些方式？
+
+B: For new customers, we ask for a 30 percent deposit by T/T, and the balance before shipment.
+对于新客户，我们要求电汇 30% 的定金，余款在发货前付清。
+
+A: Could we pay the balance against a copy of the bill of lading instead?
+我们能不能改为见提单副本付余款？
+
+B: Yes, that's acceptable. We'll email you the copy as soon as the goods are on board.
+可以，这个可以接受。货物一装船，我们就把副本用邮件发给你。
+
+A: Do you accept a letter of credit for larger orders?
+大一些的订单，你们接受信用证吗？
+
+B: Yes. For orders over 50,000 dollars, we accept an irrevocable L/C at sight.
+接受。5 万美元以上的订单，我们接受不可撤销的即期信用证。
+
+A: Good. And which currency do you prefer?
+好的。那你们希望用哪种货币？
+
+B: We quote in US dollars. I'll put our bank details on the proforma invoice.
+我们用美元报价。我会把银行资料写在形式发票上。
+
+A: Fine. We'll arrange the deposit as soon as we receive it.
+好的。我们一收到就安排支付定金。
+
+== terms
+payment terms = 付款方式；付款条件
+deposit = 定金；预付款
+T/T = 电汇
+balance = 余款；尾款
+shipment = 发货；装运
+bill of lading = 提单
+acceptable = 可以接受的
+goods = 货物
+on board = 已装船
+letter of credit = 信用证
+irrevocable = 不可撤销的
+L/C at sight = 即期信用证
+currency = 货币
+bank details = 银行资料；收款账户信息
+proforma invoice = 形式发票
+arrange = 安排

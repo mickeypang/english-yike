@@ -1,0 +1,51 @@
+id: trd-03
+cat: trd
+kind: 对话
+title: Negotiating the Price
+title_zh: 价格谈判
+scene: James 收到报价后打电话给 Sarah 还价，双方围绕数量和折扣讨价还价。
+roles: A=买家 James, B=卖家 Sarah
+voice: A=bm_george, B=af_heart
+
+== text
+A: Thank you for the quotation, but frankly, your price is higher than we expected.
+谢谢你的报价，不过坦白说，你们的价格比我们预期的要高。
+
+B: I understand. May I ask what your target price is?
+我理解。可以问一下你们的目标价是多少吗？
+
+A: Another supplier has offered us 25 dollars for a similar model.
+另一家供应商给我们的类似型号报价是 25 美元。
+
+B: Our cameras use a better image sensor, and the housing is metal, not plastic.
+我们的摄像机用的是更好的图像传感器，而且外壳是金属的，不是塑料的。
+
+A: I can see the difference, but our market is very price-sensitive. Can you do 26?
+我能看出区别，但我们的市场对价格非常敏感。26 美元能做吗？
+
+B: If you increase the order to 1,000 units, we can give you a 5 percent discount.
+如果你们把订单增加到 1000 台，我们可以给 5% 的折扣。
+
+A: That would be 26 dollars and 60 cents each. What if we order 800 units?
+那就是每台 26 美元 60 美分。如果我们订 800 台呢？
+
+B: For 800 units, the best I can do is 27 dollars, plus some free spare parts.
+800 台的话，我最多只能做到 27 美元，另外赠送一些备件。
+
+A: All right. Let me discuss it with my boss and get back to you tomorrow.
+好吧。我和老板商量一下，明天给你答复。
+
+== terms
+frankly = 坦白说
+target price = 目标价
+supplier = 供应商
+offer | has offered = 报价；提供
+image sensor = 图像传感器
+housing = 外壳
+price-sensitive = 对价格敏感的
+increase = 增加
+percent = 百分之……
+discount = 折扣
+the best I can do = 我能给的最好条件
+spare part | spare parts = 备件
+get back to = 回复；答复

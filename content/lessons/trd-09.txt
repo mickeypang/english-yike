@@ -1,0 +1,53 @@
+id: trd-09
+cat: trd
+kind: 知识讲解
+title: Shipping Documents
+title_zh: 货运单证
+scene: 货物发出之后，卖方要准备哪些单证，买方凭什么清关提货。
+voice: bf_emma
+
+== text
+After the goods are shipped, the seller must prepare a set of shipping documents for the buyer.
+货物发运之后，卖方必须为买方准备一套货运单证。
+
+The most important one is the bill of lading, which is the document of title to the goods.
+其中最重要的是提单，它是货物的物权凭证。
+
+The commercial invoice shows the description, quantity, and value of the goods.
+商业发票上列明货物的品名、数量和价值。
+
+The packing list gives the number of cartons, the net weight, and the gross weight.
+装箱单上列出箱数、净重和毛重。
+
+Many countries also require a certificate of origin to decide the rate of import duty.
+许多国家还要求提供原产地证，用来确定进口关税的税率。
+
+The HS code on the documents must be correct, or the goods may be held by customs.
+单证上的海关编码必须正确，否则货物可能被海关扣留。
+
+The buyer needs the original bill of lading to pick up the goods at the port.
+买方需要凭正本提单在港口提货。
+
+So the seller either sends the originals by express or arranges a telex release.
+所以卖方要么用快递寄出正本，要么安排电放。
+
+Even a small mistake in the documents can delay customs clearance and cost money.
+单证上哪怕一个小小的错误，也可能耽误清关并造成损失。
+
+== terms
+shipping documents = 货运单证
+bill of lading = 提单
+document of title = 物权凭证
+commercial invoice = 商业发票
+description = 品名；货物描述
+quantity = 数量
+packing list = 装箱单
+net weight = 净重
+gross weight = 毛重
+certificate of origin = 原产地证
+import duty = 进口关税
+HS code = 海关编码（HS 编码）
+customs = 海关
+original | originals = 正本
+telex release = 电放
+customs clearance = 清关

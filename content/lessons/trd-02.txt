@@ -1,0 +1,52 @@
+id: trd-02
+cat: trd
+kind: 邮件
+title: Replying with a Quotation
+title_zh: 回复报价
+scene: 深圳厂商的销售 Sarah 回复 James 的询盘，附上目录和报价。
+voice: af_heart
+
+== text
+Dear James, thank you for your inquiry about our IP cameras.
+James 您好，感谢您对我们网络摄像机的询价。
+
+Please find our catalog and quotation attached to this email.
+我们的产品目录和报价单已附在本邮件中，请查收。
+
+The unit price of the 4-megapixel dome camera is 28 US dollars, FOB Shenzhen.
+400 万像素半球摄像机的单价是 28 美元，FOB 深圳。
+
+This price is based on an order of 500 units. For larger orders, we can offer a discount.
+这个价格是按 500 台的订单计算的。订单量更大的话，我们可以给予折扣。
+
+Our minimum order quantity is 100 units per model.
+我们的最小起订量是每个型号 100 台。
+
+The lead time is 15 days after we receive your deposit.
+交货期是收到贵方定金后 15 天。
+
+All our cameras are CE certified and come with a 2-year warranty.
+我们所有的摄像机都通过了 CE 认证，并提供两年质保。
+
+The quotation is valid for 30 days.
+本报价有效期为 30 天。
+
+If you have any questions, please feel free to contact me. Best regards, Sarah.
+如有任何问题，请随时与我联系。此致敬礼，Sarah。
+
+== terms
+inquiry = 询盘；询价
+quotation = 报价单
+attached = 随附的；附件中的
+unit price = 单价
+FOB = 离岸价（船上交货）
+be based on | is based on = 以……为基础；按……计算
+discount = 折扣
+minimum order quantity = 最小起订量（MOQ）
+model = 型号
+lead time = 交货期；生产周期
+deposit = 定金；预付款
+certified = 经过认证的
+warranty = 质保；保修
+valid = 有效的
+feel free to = 请随时；尽管

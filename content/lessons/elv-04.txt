@@ -1,0 +1,53 @@
+id: elv-04
+cat: elv
+kind: 对话
+title: Installing a Dome Camera
+title_zh: 安装半球摄像机
+scene: 师傅带着新来的工人，在主入口安装一台半球摄像机。
+roles: A=师傅, B=新工人
+voice: A=bm_george, B=af_heart
+
+== text
+A: We need to mount this dome camera on the ceiling near the main entrance.
+我们要把这台半球摄像机装在主入口附近的天花板上。
+
+B: Okay. Should I drill the holes first, or run the cable first?
+好的。我应该先打孔，还是先布线？
+
+A: Run the cable first. Make sure there is enough slack to reach the camera.
+先布线。要确保留有足够的余量能够到摄像机。
+
+B: Done. The cable is through. Shall I crimp an RJ45 connector on this end?
+好了，线穿过来了。要我在这一头压一个 RJ45 水晶头吗？
+
+A: Yes, and test it before you plug it in. The camera gets its power from the PoE switch.
+对，插上之前先测一下。摄像机是由 PoE 交换机供电的。
+
+B: The tester shows all 8 wires are good. I'm fixing the bracket now.
+测线仪显示 8 根线都正常。我现在固定支架。
+
+A: Good. Now adjust the angle so that the camera covers the whole doorway.
+好。现在调整角度，让摄像机覆盖整个门口。
+
+B: How does the picture look on your phone?
+你手机上看画面怎么样？
+
+A: A little too high. Tilt it down a bit. That's it. Now tighten the screws.
+有点偏高。往下调一点。好了。现在把螺丝拧紧。
+
+== terms
+mount = 安装；固定
+dome camera = 半球摄像机
+drill = 钻（孔）
+run the cable = 布线；走线
+slack = 余量；松弛的部分
+crimp = 压接
+RJ45 connector = RJ45 水晶头
+plug in | plug it in = 插上；接通
+PoE switch = PoE 交换机（以太网供电）
+tester = 测试仪；测线仪
+bracket = 支架
+adjust = 调整
+angle = 角度
+tilt = 倾斜；调俯仰
+screw | screws = 螺丝

@@ -1,0 +1,52 @@
+id: elv-05
+cat: elv
+kind: 调试说明
+title: Setting Up the NVR
+title_zh: 调试录像机
+scene: 摄像机装好之后，把它们接入网络硬盘录像机并完成基本设置。
+voice: af_heart
+
+== text
+Once all the cameras are installed, we need to add them to the NVR.
+所有摄像机安装完毕后，我们需要把它们添加到录像机里。
+
+First, give each camera a fixed IP address so that it does not change after a reboot.
+首先，给每台摄像机设置一个固定的 IP 地址，这样重启后地址不会变。
+
+Log in to the NVR, search for the cameras on the network, and add them one by one.
+登录录像机，搜索网络上的摄像机，然后逐个添加。
+
+Change the default password on every device. This is a basic security requirement.
+修改每台设备的默认密码。这是一项基本的安全要求。
+
+Set the recording mode to continuous for the entrances and to motion detection for the storage rooms.
+出入口的录像模式设为连续录像，库房设为移动侦测录像。
+
+Check that the date and time are correct, because the recordings may be used as evidence.
+检查日期和时间是否正确，因为录像可能会被用作证据。
+
+With 8 cameras, two hard drives can store about 30 days of video.
+8 台摄像机的情况下，两块硬盘大约可以存储 30 天的录像。
+
+Finally, play back a short recording from each camera to make sure everything works.
+最后，回放每台摄像机的一小段录像，确保一切正常。
+
+Write down the IP addresses and passwords, and give the list to the client's administrator.
+把 IP 地址和密码记录下来，并把清单交给客户的管理员。
+
+== terms
+NVR = 网络硬盘录像机
+IP address | IP addresses = IP 地址
+reboot = 重启
+log in = 登录
+default password = 默认密码
+device = 设备
+security requirement = 安全要求
+recording mode = 录像模式
+continuous = 连续的
+motion detection = 移动侦测
+storage room | storage rooms = 库房；储藏室
+evidence = 证据
+hard drive | hard drives = 硬盘
+play back = 回放
+administrator = 管理员

@@ -1,0 +1,51 @@
+id: elv-02
+cat: elv
+kind: 班前交底
+title: Pulling Network Cable
+title_zh: 敷设网线
+scene: 开工前，班组长向工人交代今天的布线任务和注意事项。
+voice: bm_george
+
+== text
+Today we are going to pull Cat6 cable from the telecom room to the offices on the third floor.
+今天我们要把六类线从弱电间敷设到三楼的各个办公室。
+
+Before you start, check the drawings and confirm the route of each cable.
+开始之前，先查看图纸，确认每根线缆的走向。
+
+Label both ends of every cable before you pull it. It saves a lot of time later.
+每根线缆在敷设之前，两端都要贴好标签。这样后面能省很多时间。
+
+Do not pull too hard, and do not bend the cable sharply, or you may damage the pairs inside.
+不要用力猛拉，也不要把线缆折成死弯，否则可能损伤里面的线对。
+
+Keep network cables at least 30 centimeters away from power cables to avoid interference.
+网线与电力电缆至少保持 30 厘米的距离，以避免干扰。
+
+The maximum length of each run is 90 meters, so measure before you cut.
+每条线路的最大长度是 90 米，所以剪线之前先量好。
+
+Leave about 2 meters of extra cable at the rack end and half a meter at the outlet.
+在机柜端预留大约 2 米的余量，在插座端预留半米。
+
+Use cable ties to fix the cables in the tray, but do not tighten them too much.
+用扎带把线缆固定在桥架里，但不要扎得太紧。
+
+When you finish, clean up the work area and report any problems to me.
+完工后，清理好作业区域，有任何问题向我汇报。
+
+== terms
+pull cable | pull Cat6 cable = 敷设线缆；拉线
+telecom room = 弱电间；电信间
+drawings = 图纸
+route = 路由；走线路径
+label = 标签；贴标签
+bend = 弯折
+pair | pairs = 线对
+power cable | power cables = 电力电缆；强电线
+interference = 干扰
+run = （一条）布线线路
+outlet = 插座；信息点
+cable tie | cable ties = 扎带
+tray = 桥架；线槽
+tighten = 扎紧；拧紧

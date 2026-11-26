@@ -1,0 +1,8500 @@
+[
+ {
+  "file": "elv-01/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Good morning. I'm here to do the site survey for the new C C T V system."
+ },
+ {
+  "file": "elv-01/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Welcome. Here is the floor plan. We need cameras at every entrance and in the parking lot."
+ },
+ {
+  "file": "elv-01/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Thanks. Where is the equipment room? I need to check the rack space and the power supply."
+ },
+ {
+  "file": "elv-01/04.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "It's on the second floor, next to the elevator. I'll take you there."
+ },
+ {
+  "file": "elv-01/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Is there an existing cable tray above the ceiling, or do we need to install new conduit?"
+ },
+ {
+  "file": "elv-01/06.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "There is a cable tray along the corridor, but not in the parking lot."
+ },
+ {
+  "file": "elv-01/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Then we'll run conduit along the wall there. I'll also measure the distance from each camera to the switch."
+ },
+ {
+  "file": "elv-01/08.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "How long will the survey take?"
+ },
+ {
+  "file": "elv-01/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "About 2 hours. I'll send you the survey report and a quotation by Friday."
+ },
+ {
+  "file": "elv-02/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Today we are going to pull Cat 6 cable from the telecom room to the offices on the third floor."
+ },
+ {
+  "file": "elv-02/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Before you start, check the drawings and confirm the route of each cable."
+ },
+ {
+  "file": "elv-02/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Label both ends of every cable before you pull it. It saves a lot of time later."
+ },
+ {
+  "file": "elv-02/04.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Do not pull too hard, and do not bend the cable sharply, or you may damage the pairs inside."
+ },
+ {
+  "file": "elv-02/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Keep network cables at least 30 centimeters away from power cables to avoid interference."
+ },
+ {
+  "file": "elv-02/06.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The maximum length of each run is 90 meters, so measure before you cut."
+ },
+ {
+  "file": "elv-02/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Leave about 2 meters of extra cable at the rack end and half a meter at the outlet."
+ },
+ {
+  "file": "elv-02/08.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Use cable ties to fix the cables in the tray, but do not tighten them too much."
+ },
+ {
+  "file": "elv-02/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "When you finish, clean up the work area and report any problems to me."
+ },
+ {
+  "file": "elv-03/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "After the cables are pulled, the next step is to terminate them at both ends."
+ },
+ {
+  "file": "elv-03/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "At the rack end, we punch down each cable on the patch panel, following the T 5 6 8 B color code."
+ },
+ {
+  "file": "elv-03/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "At the office end, we terminate the cable on a keystone jack and snap it into the faceplate."
+ },
+ {
+  "file": "elv-03/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Do not untwist the pairs more than 13 millimeters, or the cable may fail the test."
+ },
+ {
+  "file": "elv-03/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Then we test every link with a cable tester and save the results."
+ },
+ {
+  "file": "elv-03/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "If a link fails, check the termination first. Most failures are caused by a poor connection."
+ },
+ {
+  "file": "elv-03/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "A common mistake is a split pair, which passes a simple continuity test but fails at high speed."
+ },
+ {
+  "file": "elv-03/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Finally, connect the patch panel to the switch with patch cords and tidy up the rack."
+ },
+ {
+  "file": "elv-03/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "All test reports must be handed over to the client together with the as-built drawings."
+ },
+ {
+  "file": "elv-04/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We need to mount this dome camera on the ceiling near the main entrance."
+ },
+ {
+  "file": "elv-04/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Okay. Should I drill the holes first, or run the cable first?"
+ },
+ {
+  "file": "elv-04/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Run the cable first. Make sure there is enough slack to reach the camera."
+ },
+ {
+  "file": "elv-04/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Done. The cable is through. Shall I crimp an R J 45 connector on this end?"
+ },
+ {
+  "file": "elv-04/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Yes, and test it before you plug it in. The camera gets its power from the P O E switch."
+ },
+ {
+  "file": "elv-04/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The tester shows all 8 wires are good. I'm fixing the bracket now."
+ },
+ {
+  "file": "elv-04/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Good. Now adjust the angle so that the camera covers the whole doorway."
+ },
+ {
+  "file": "elv-04/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "How does the picture look on your phone?"
+ },
+ {
+  "file": "elv-04/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "A little too high. Tilt it down a bit. That's it. Now tighten the screws."
+ },
+ {
+  "file": "elv-05/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Once all the cameras are installed, we need to add them to the N V R."
+ },
+ {
+  "file": "elv-05/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "First, give each camera a fixed I P address so that it does not change after a reboot."
+ },
+ {
+  "file": "elv-05/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Log in to the N V R, search for the cameras on the network, and add them one by one."
+ },
+ {
+  "file": "elv-05/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Change the default password on every device. This is a basic security requirement."
+ },
+ {
+  "file": "elv-05/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Set the recording mode to continuous for the entrances and to motion detection for the storage rooms."
+ },
+ {
+  "file": "elv-05/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Check that the date and time are correct, because the recordings may be used as evidence."
+ },
+ {
+  "file": "elv-05/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "With 8 cameras, two hard drives can store about 30 days of video."
+ },
+ {
+  "file": "elv-05/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Finally, play back a short recording from each camera to make sure everything works."
+ },
+ {
+  "file": "elv-05/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Write down the I P addresses and passwords, and give the list to the client's administrator."
+ },
+ {
+  "file": "elv-06/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The installation is complete, and the system is ready for the acceptance inspection."
+ },
+ {
+  "file": "elv-06/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "During the inspection, we will demonstrate every function listed in the contract."
+ },
+ {
+  "file": "elv-06/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Your engineer will check the picture quality of each camera, both day and night."
+ },
+ {
+  "file": "elv-06/04.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Any defects found during the inspection will be recorded on a punch list."
+ },
+ {
+  "file": "elv-06/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We will fix all the items on the punch list within 7 working days."
+ },
+ {
+  "file": "elv-06/06.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "After that, we will hand over the as-built drawings, test reports, and user manuals."
+ },
+ {
+  "file": "elv-06/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We will also train your staff to operate the system and export video."
+ },
+ {
+  "file": "elv-06/08.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The warranty period is 2 years, starting from the date the handover certificate is signed."
+ },
+ {
+  "file": "elv-06/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "During the warranty period, we will respond to any fault within 4 hours."
+ },
+ {
+  "file": "elv-07/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "We carry out a routine inspection of the equipment room on the first Monday of every month."
+ },
+ {
+  "file": "elv-07/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "First, check the temperature and humidity. The room should stay between 18 and 27 degrees."
+ },
+ {
+  "file": "elv-07/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Look at the indicator lights on the switches and servers. A red or orange light usually means a fault."
+ },
+ {
+  "file": "elv-07/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Check the U P S display and make sure the batteries are fully charged."
+ },
+ {
+  "file": "elv-07/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "If the client agrees, test the U P S by switching off the mains power for a few minutes."
+ },
+ {
+  "file": "elv-07/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Make sure all cables are labeled and no patch cords are hanging loose."
+ },
+ {
+  "file": "elv-07/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Clean the dust from the air filters, because dust causes equipment to overheat."
+ },
+ {
+  "file": "elv-07/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Check that the grounding wire of each rack is firmly connected."
+ },
+ {
+  "file": "elv-07/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Record everything on the inspection checklist and ask the client to sign it."
+ },
+ {
+  "file": "elv-08/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Hello, the door to the server room won't open. The card reader doesn't respond at all."
+ },
+ {
+  "file": "elv-08/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "I see. Is the light on the reader on, or is it completely off?"
+ },
+ {
+  "file": "elv-08/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "It's completely off. It was working fine yesterday."
+ },
+ {
+  "file": "elv-08/04.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "It sounds like a power problem. I'll come over and check the power supply of the controller."
+ },
+ {
+  "file": "elv-08/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "I've found the fault. The fuse in the power supply has blown, so the reader has no power."
+ },
+ {
+  "file": "elv-08/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Can you fix it today? Our engineers need to get into the room."
+ },
+ {
+  "file": "elv-08/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Yes. I have a spare fuse in the van. It will take about 20 minutes to replace it."
+ },
+ {
+  "file": "elv-08/08.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "It's working again. I also measured the voltage with a multimeter, and it is stable at 12 volts."
+ },
+ {
+  "file": "elv-08/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Great. Could you write a short service report for our records?"
+ },
+ {
+  "file": "elv-09/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Camera 12 in the warehouse has been offline since last night. Can you take a look?"
+ },
+ {
+  "file": "elv-09/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Sure. First I'll ping its I P address from the N V R to see if it responds."
+ },
+ {
+  "file": "elv-09/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "There's no reply. Is the link light on the switch port on?"
+ },
+ {
+  "file": "elv-09/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "No, the port light is off, but the other ports are blinking normally."
+ },
+ {
+  "file": "elv-09/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Then try plugging the cable into another port. If the light comes on, the port is faulty."
+ },
+ {
+  "file": "elv-09/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "I tried. It's still off, so the problem must be the cable or the camera itself."
+ },
+ {
+  "file": "elv-09/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Test the cable with the tester. A forklift may have damaged it somewhere along the wall."
+ },
+ {
+  "file": "elv-09/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "You're right. Wires 3 and 6 are open. I'll replace that section of cable."
+ },
+ {
+  "file": "elv-09/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Good. After that, check the picture and update the maintenance log."
+ },
+ {
+  "file": "elv-10/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Dear Mr. Lee, I am writing to update you on the camera fault you reported this morning."
+ },
+ {
+  "file": "elv-10/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Our technician arrived on site at 10 o'clock and found that 4 cameras on the first floor were offline."
+ },
+ {
+  "file": "elv-10/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The cause was a P O E switch in the telecom room, which had been damaged by a power surge."
+ },
+ {
+  "file": "elv-10/04.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We replaced the switch with a spare unit, and all 4 cameras came back online at eleven thirty."
+ },
+ {
+  "file": "elv-10/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "No recordings were lost, except for the 90 minutes when the cameras were down."
+ },
+ {
+  "file": "elv-10/06.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The damaged switch is still under warranty, so there will be no charge for the replacement."
+ },
+ {
+  "file": "elv-10/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "To prevent this from happening again, we recommend installing a surge protector in the telecom room."
+ },
+ {
+  "file": "elv-10/08.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Please let me know if you would like us to arrange this work next week."
+ },
+ {
+  "file": "elv-10/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We apologize for the inconvenience. Best regards, David Chen."
+ },
+ {
+  "file": "trd-01/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Dear Sir or Madam, we visited your booth at the security exhibition in Dubai last month."
+ },
+ {
+  "file": "trd-01/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We are a distributor of security products in Kenya, and I am writing to inquire about your I P cameras."
+ },
+ {
+  "file": "trd-01/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Could you please send us your latest catalog and price list?"
+ },
+ {
+  "file": "trd-01/04.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We are especially interested in 4 megapixel dome cameras with night vision."
+ },
+ {
+  "file": "trd-01/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Please quote your best price for 500 units, and tell us which port you ship from."
+ },
+ {
+  "file": "trd-01/06.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We would also like to know your minimum order quantity and lead time."
+ },
+ {
+  "file": "trd-01/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Do your products have C E certification? Our customers often ask for it."
+ },
+ {
+  "file": "trd-01/08.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "If your prices are competitive, we plan to place a trial order next month."
+ },
+ {
+  "file": "trd-01/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "We look forward to your reply. Best regards, James."
+ },
+ {
+  "file": "trd-02/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Dear James, thank you for your inquiry about our I P cameras."
+ },
+ {
+  "file": "trd-02/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Please find our catalog and quotation attached to this email."
+ },
+ {
+  "file": "trd-02/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The unit price of the 4 megapixel dome camera is 28 U S dollars, F O B Shenzhen."
+ },
+ {
+  "file": "trd-02/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "This price is based on an order of 500 units. For larger orders, we can offer a discount."
+ },
+ {
+  "file": "trd-02/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Our minimum order quantity is 100 units per model."
+ },
+ {
+  "file": "trd-02/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The lead time is 15 days after we receive your deposit."
+ },
+ {
+  "file": "trd-02/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "All our cameras are C E certified and come with a 2-year warranty."
+ },
+ {
+  "file": "trd-02/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The quotation is valid for 30 days."
+ },
+ {
+  "file": "trd-02/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "If you have any questions, please feel free to contact me. Best regards, Sarah."
+ },
+ {
+  "file": "trd-03/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Thank you for the quotation, but frankly, your price is higher than we expected."
+ },
+ {
+  "file": "trd-03/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "I understand. May I ask what your target price is?"
+ },
+ {
+  "file": "trd-03/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Another supplier has offered us 25 dollars for a similar model."
+ },
+ {
+  "file": "trd-03/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Our cameras use a better image sensor, and the housing is metal, not plastic."
+ },
+ {
+  "file": "trd-03/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "I can see the difference, but our market is very price-sensitive. Can you do 26?"
+ },
+ {
+  "file": "trd-03/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "If you increase the order to 1,000 units, we can give you a 5 percent discount."
+ },
+ {
+  "file": "trd-03/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "That would be 26 dollars and 60 cents each. What if we order 800 units?"
+ },
+ {
+  "file": "trd-03/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "For 800 units, the best I can do is 27 dollars, plus some free spare parts."
+ },
+ {
+  "file": "trd-03/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "All right. Let me discuss it with my boss and get back to you tomorrow."
+ },
+ {
+  "file": "trd-04/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Before we place the order, we would like to test some samples."
+ },
+ {
+  "file": "trd-04/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Of course. How many samples do you need?"
+ },
+ {
+  "file": "trd-04/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Two dome cameras and one bullet camera. Are the samples free?"
+ },
+ {
+  "file": "trd-04/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The samples are free, but we ask new customers to pay the freight."
+ },
+ {
+  "file": "trd-04/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "That's fair. Please send them by express to our office in Nairobi."
+ },
+ {
+  "file": "trd-04/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Sure. Do you have a courier account, or shall we prepay the freight and add it to the invoice?"
+ },
+ {
+  "file": "trd-04/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Please prepay it. How long will the parcel take to arrive?"
+ },
+ {
+  "file": "trd-04/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "About 5 working days. I'll send you the tracking number as soon as it is shipped."
+ },
+ {
+  "file": "trd-04/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Great. If the samples pass our tests, we will confirm the order right away."
+ },
+ {
+  "file": "trd-05/01.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The samples work well. Now let's talk about the payment terms. What do you usually accept?"
+ },
+ {
+  "file": "trd-05/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "For new customers, we ask for a 30 percent deposit by T T, and the balance before shipment."
+ },
+ {
+  "file": "trd-05/03.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Could we pay the balance against a copy of the bill of lading instead?"
+ },
+ {
+  "file": "trd-05/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Yes, that's acceptable. We'll email you the copy as soon as the goods are on board."
+ },
+ {
+  "file": "trd-05/05.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Do you accept a letter of credit for larger orders?"
+ },
+ {
+  "file": "trd-05/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Yes. For orders over 50,000 dollars, we accept an irrevocable L C at sight."
+ },
+ {
+  "file": "trd-05/07.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Good. And which currency do you prefer?"
+ },
+ {
+  "file": "trd-05/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "We quote in U S dollars. I'll put our bank details on the proforma invoice."
+ },
+ {
+  "file": "trd-05/09.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Fine. We'll arrange the deposit as soon as we receive it."
+ },
+ {
+  "file": "trd-06/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Dear James, thank you for your purchase order. We are pleased to confirm it as follows."
+ },
+ {
+  "file": "trd-06/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The order is for 800 dome cameras at 27 U S dollars each, for a total of 21,600 U S dollars."
+ },
+ {
+  "file": "trd-06/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The price is F O B Shenzhen, and the goods will be packed in export cartons on pallets."
+ },
+ {
+  "file": "trd-06/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Each carton will be marked with your company name and the order number."
+ },
+ {
+  "file": "trd-06/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The delivery date is April 20, provided that we receive your deposit by March 30."
+ },
+ {
+  "file": "trd-06/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Please check the attached proforma invoice, sign it, and send it back to us."
+ },
+ {
+  "file": "trd-06/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Once we receive the deposit, we will start production immediately."
+ },
+ {
+  "file": "trd-06/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "We will send you photos of the goods before shipment for your approval."
+ },
+ {
+  "file": "trd-06/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Thank you for your trust. We will do our best to make this first order a success."
+ },
+ {
+  "file": "trd-07/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Hello James, this is Sarah. I'm afraid I have some bad news about your order."
+ },
+ {
+  "file": "trd-07/02.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Oh. What's the problem?"
+ },
+ {
+  "file": "trd-07/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "One of our component suppliers delivered the lenses late, so production is behind schedule."
+ },
+ {
+  "file": "trd-07/04.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "How long is the delay? We promised our customers delivery by the end of May."
+ },
+ {
+  "file": "trd-07/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "About one week. The new delivery date will be April 27 instead of April 20."
+ },
+ {
+  "file": "trd-07/06.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "That's a problem for us. Is there any way to speed things up?"
+ },
+ {
+  "file": "trd-07/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "We can ship 400 units on time and the rest a week later, if partial shipment is acceptable."
+ },
+ {
+  "file": "trd-07/08.m4a",
+  "voice": "bm_george",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "That works, but the extra freight should be at your expense."
+ },
+ {
+  "file": "trd-07/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Agreed. We'll cover the extra cost, and I'm very sorry for the trouble."
+ },
+ {
+  "file": "trd-08/01.m4a",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Hello, I'm calling from the freight forwarder appointed by your customer in Kenya."
+ },
+ {
+  "file": "trd-08/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Hello. The first 400 units will be ready on April 18. When is the next vessel to Mombasa?"
+ },
+ {
+  "file": "trd-08/03.m4a",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "There is one leaving Shenzhen on April 24. The cut-off date for cargo is April 21."
+ },
+ {
+  "file": "trd-08/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "That works. It's 40 cartons on 2 pallets, about 600 kilograms in total."
+ },
+ {
+  "file": "trd-08/05.m4a",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "That's much less than a full container, so it will go as L C L cargo."
+ },
+ {
+  "file": "trd-08/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Fine. Where should we deliver the goods?"
+ },
+ {
+  "file": "trd-08/07.m4a",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "To our warehouse in Yantian. I'll email you the shipping order with the address."
+ },
+ {
+  "file": "trd-08/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "And who handles the export customs declaration?"
+ },
+ {
+  "file": "trd-08/09.m4a",
+  "voice": "am_michael",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "You do, since the terms are F O B. Please send us the packing list and commercial invoice by April 19."
+ },
+ {
+  "file": "trd-09/01.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "After the goods are shipped, the seller must prepare a set of shipping documents for the buyer."
+ },
+ {
+  "file": "trd-09/02.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The most important one is the bill of lading, which is the document of title to the goods."
+ },
+ {
+  "file": "trd-09/03.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The commercial invoice shows the description, quantity, and value of the goods."
+ },
+ {
+  "file": "trd-09/04.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The packing list gives the number of cartons, the net weight, and the gross weight."
+ },
+ {
+  "file": "trd-09/05.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Many countries also require a certificate of origin to decide the rate of import duty."
+ },
+ {
+  "file": "trd-09/06.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The H S code on the documents must be correct, or the goods may be held by customs."
+ },
+ {
+  "file": "trd-09/07.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "The buyer needs the original bill of lading to pick up the goods at the port."
+ },
+ {
+  "file": "trd-09/08.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "So the seller either sends the originals by express or arranges a telex release."
+ },
+ {
+  "file": "trd-09/09.m4a",
+  "voice": "bf_emma",
+  "lang": "en-gb",
+  "speed": 0.95,
+  "text": "Even a small mistake in the documents can delay customs clearance and cost money."
+ },
+ {
+  "file": "trd-10/01.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Dear James, thank you for your email and the photos. I am sorry to hear that 12 cameras have a blurred image."
+ },
+ {
+  "file": "trd-10/02.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "Our engineers have tested other cameras from the same batch and found the cause."
+ },
+ {
+  "file": "trd-10/03.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "The lens in some units was not tightened properly, so it went out of focus during transport."
+ },
+ {
+  "file": "trd-10/04.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "This is clearly our responsibility, and we sincerely apologize for it."
+ },
+ {
+  "file": "trd-10/05.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "We will send you 12 replacement cameras by air this week, free of charge."
+ },
+ {
+  "file": "trd-10/06.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "You do not need to return the defective units. Please keep them for spare parts."
+ },
+ {
+  "file": "trd-10/07.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "We have also added an extra inspection step to make sure this does not happen again."
+ },
+ {
+  "file": "trd-10/08.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "As compensation, we would like to offer you a 2 percent discount on your next order."
+ },
+ {
+  "file": "trd-10/09.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.95,
+  "text": "We value your business and hope to continue our cooperation for many years. Best regards, Sarah."
+ },
+ {
+  "file": "terms/site-survey.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "site survey"
+ },
+ {
+  "file": "terms/cctv-system.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "C C T V system"
+ },
+ {
+  "file": "terms/floor-plan.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "floor plan"
+ },
+ {
+  "file": "terms/entrance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "entrance"
+ },
+ {
+  "file": "terms/parking-lot.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "parking lot"
+ },
+ {
+  "file": "terms/equipment-room.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "equipment room"
+ },
+ {
+  "file": "terms/rack.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "rack"
+ },
+ {
+  "file": "terms/power-supply.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "power supply"
+ },
+ {
+  "file": "terms/cable-tray.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cable tray"
+ },
+ {
+  "file": "terms/ceiling.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ceiling"
+ },
+ {
+  "file": "terms/conduit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "conduit"
+ },
+ {
+  "file": "terms/corridor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "corridor"
+ },
+ {
+  "file": "terms/switch.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "switch"
+ },
+ {
+  "file": "terms/quotation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "quotation"
+ },
+ {
+  "file": "terms/pull-cable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pull cable"
+ },
+ {
+  "file": "terms/telecom-room.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "telecom room"
+ },
+ {
+  "file": "terms/drawings.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "drawings"
+ },
+ {
+  "file": "terms/route.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "route"
+ },
+ {
+  "file": "terms/label.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "label"
+ },
+ {
+  "file": "terms/bend.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bend"
+ },
+ {
+  "file": "terms/pair.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pair"
+ },
+ {
+  "file": "terms/power-cable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "power cable"
+ },
+ {
+  "file": "terms/interference.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "interference"
+ },
+ {
+  "file": "terms/run.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "run"
+ },
+ {
+  "file": "terms/outlet.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "outlet"
+ },
+ {
+  "file": "terms/cable-tie.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cable tie"
+ },
+ {
+  "file": "terms/tray.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tray"
+ },
+ {
+  "file": "terms/tighten.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tighten"
+ },
+ {
+  "file": "terms/terminate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "terminate"
+ },
+ {
+  "file": "terms/punch-down.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "punch down"
+ },
+ {
+  "file": "terms/patch-panel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "patch panel"
+ },
+ {
+  "file": "terms/color-code.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "color code"
+ },
+ {
+  "file": "terms/keystone-jack.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "keystone jack"
+ },
+ {
+  "file": "terms/faceplate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "faceplate"
+ },
+ {
+  "file": "terms/untwist.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "untwist"
+ },
+ {
+  "file": "terms/cable-tester.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cable tester"
+ },
+ {
+  "file": "terms/link.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "link"
+ },
+ {
+  "file": "terms/termination.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "termination"
+ },
+ {
+  "file": "terms/poor-connection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "poor connection"
+ },
+ {
+  "file": "terms/split-pair.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "split pair"
+ },
+ {
+  "file": "terms/continuity-test.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "continuity test"
+ },
+ {
+  "file": "terms/patch-cord.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "patch cord"
+ },
+ {
+  "file": "terms/as-built-drawings.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "as-built drawings"
+ },
+ {
+  "file": "terms/mount.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mount"
+ },
+ {
+  "file": "terms/dome-camera.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "dome camera"
+ },
+ {
+  "file": "terms/drill.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "drill"
+ },
+ {
+  "file": "terms/run-the-cable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "run the cable"
+ },
+ {
+  "file": "terms/slack.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "slack"
+ },
+ {
+  "file": "terms/crimp.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "crimp"
+ },
+ {
+  "file": "terms/rj45-connector.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "R J 45 connector"
+ },
+ {
+  "file": "terms/plug-in.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "plug in"
+ },
+ {
+  "file": "terms/poe-switch.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "P O E switch"
+ },
+ {
+  "file": "terms/tester.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tester"
+ },
+ {
+  "file": "terms/bracket.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bracket"
+ },
+ {
+  "file": "terms/adjust.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "adjust"
+ },
+ {
+  "file": "terms/angle.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "angle"
+ },
+ {
+  "file": "terms/tilt.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tilt"
+ },
+ {
+  "file": "terms/screw.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "screw"
+ },
+ {
+  "file": "terms/nvr.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "N V R"
+ },
+ {
+  "file": "terms/ip-address.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "I P address"
+ },
+ {
+  "file": "terms/reboot.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reboot"
+ },
+ {
+  "file": "terms/log-in.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "log in"
+ },
+ {
+  "file": "terms/default-password.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "default password"
+ },
+ {
+  "file": "terms/device.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "device"
+ },
+ {
+  "file": "terms/security-requirement.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "security requirement"
+ },
+ {
+  "file": "terms/recording-mode.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "recording mode"
+ },
+ {
+  "file": "terms/continuous.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "continuous"
+ },
+ {
+  "file": "terms/motion-detection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "motion detection"
+ },
+ {
+  "file": "terms/storage-room.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "storage room"
+ },
+ {
+  "file": "terms/evidence.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "evidence"
+ },
+ {
+  "file": "terms/hard-drive.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hard drive"
+ },
+ {
+  "file": "terms/play-back.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "play back"
+ },
+ {
+  "file": "terms/administrator.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "administrator"
+ },
+ {
+  "file": "terms/installation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "installation"
+ },
+ {
+  "file": "terms/acceptance-inspection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "acceptance inspection"
+ },
+ {
+  "file": "terms/demonstrate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "demonstrate"
+ },
+ {
+  "file": "terms/contract.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "contract"
+ },
+ {
+  "file": "terms/picture-quality.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "picture quality"
+ },
+ {
+  "file": "terms/defect.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "defect"
+ },
+ {
+  "file": "terms/punch-list.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "punch list"
+ },
+ {
+  "file": "terms/working-day.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "working day"
+ },
+ {
+  "file": "terms/hand-over.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hand over"
+ },
+ {
+  "file": "terms/user-manual.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "user manual"
+ },
+ {
+  "file": "terms/train.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "train"
+ },
+ {
+  "file": "terms/export.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "export"
+ },
+ {
+  "file": "terms/warranty-period.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "warranty period"
+ },
+ {
+  "file": "terms/handover-certificate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "handover certificate"
+ },
+ {
+  "file": "terms/respond.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "respond"
+ },
+ {
+  "file": "terms/fault.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fault"
+ },
+ {
+  "file": "terms/carry-out.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "carry out"
+ },
+ {
+  "file": "terms/routine-inspection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "routine inspection"
+ },
+ {
+  "file": "terms/temperature.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "temperature"
+ },
+ {
+  "file": "terms/humidity.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "humidity"
+ },
+ {
+  "file": "terms/indicator-light.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "indicator light"
+ },
+ {
+  "file": "terms/server.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "server"
+ },
+ {
+  "file": "terms/ups.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "U P S"
+ },
+ {
+  "file": "terms/battery.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "battery"
+ },
+ {
+  "file": "terms/fully-charged.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fully charged"
+ },
+ {
+  "file": "terms/mains-power.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mains power"
+ },
+ {
+  "file": "terms/air-filter.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "air filter"
+ },
+ {
+  "file": "terms/overheat.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "overheat"
+ },
+ {
+  "file": "terms/grounding-wire.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "grounding wire"
+ },
+ {
+  "file": "terms/firmly.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "firmly"
+ },
+ {
+  "file": "terms/inspection-checklist.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inspection checklist"
+ },
+ {
+  "file": "terms/server-room.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "server room"
+ },
+ {
+  "file": "terms/card-reader.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "card reader"
+ },
+ {
+  "file": "terms/controller.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "controller"
+ },
+ {
+  "file": "terms/fuse.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fuse"
+ },
+ {
+  "file": "terms/blow.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "blow"
+ },
+ {
+  "file": "terms/spare.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "spare"
+ },
+ {
+  "file": "terms/replace.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "replace"
+ },
+ {
+  "file": "terms/voltage.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "voltage"
+ },
+ {
+  "file": "terms/multimeter.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "multimeter"
+ },
+ {
+  "file": "terms/stable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "stable"
+ },
+ {
+  "file": "terms/service-report.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "service report"
+ },
+ {
+  "file": "terms/warehouse.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "warehouse"
+ },
+ {
+  "file": "terms/offline.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "offline"
+ },
+ {
+  "file": "terms/ping.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ping"
+ },
+ {
+  "file": "terms/reply.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reply"
+ },
+ {
+  "file": "terms/link-light.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "link light"
+ },
+ {
+  "file": "terms/port.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "port"
+ },
+ {
+  "file": "terms/blink.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "blink"
+ },
+ {
+  "file": "terms/faulty.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "faulty"
+ },
+ {
+  "file": "terms/forklift.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "forklift"
+ },
+ {
+  "file": "terms/damage.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "damage"
+ },
+ {
+  "file": "terms/open.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "open"
+ },
+ {
+  "file": "terms/section.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "section"
+ },
+ {
+  "file": "terms/maintenance-log.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "maintenance log"
+ },
+ {
+  "file": "terms/update.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "update"
+ },
+ {
+  "file": "terms/technician.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "technician"
+ },
+ {
+  "file": "terms/on-site.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "on site"
+ },
+ {
+  "file": "terms/cause.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cause"
+ },
+ {
+  "file": "terms/power-surge.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "power surge"
+ },
+ {
+  "file": "terms/spare-unit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "spare unit"
+ },
+ {
+  "file": "terms/come-back-online.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "come back online"
+ },
+ {
+  "file": "terms/down.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "down"
+ },
+ {
+  "file": "terms/under-warranty.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "under warranty"
+ },
+ {
+  "file": "terms/charge.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "charge"
+ },
+ {
+  "file": "terms/replacement.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "replacement"
+ },
+ {
+  "file": "terms/prevent.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "prevent"
+ },
+ {
+  "file": "terms/recommend.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "recommend"
+ },
+ {
+  "file": "terms/surge-protector.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "surge protector"
+ },
+ {
+  "file": "terms/arrange.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "arrange"
+ },
+ {
+  "file": "terms/apologize.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "apologize"
+ },
+ {
+  "file": "terms/inconvenience.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inconvenience"
+ },
+ {
+  "file": "terms/booth.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "booth"
+ },
+ {
+  "file": "terms/exhibition.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "exhibition"
+ },
+ {
+  "file": "terms/distributor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "distributor"
+ },
+ {
+  "file": "terms/inquire.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inquire"
+ },
+ {
+  "file": "terms/catalog.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "catalog"
+ },
+ {
+  "file": "terms/price-list.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "price list"
+ },
+ {
+  "file": "terms/megapixel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "megapixel"
+ },
+ {
+  "file": "terms/night-vision.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "night vision"
+ },
+ {
+  "file": "terms/quote.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "quote"
+ },
+ {
+  "file": "terms/unit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "unit"
+ },
+ {
+  "file": "terms/minimum-order-quantity.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "minimum order quantity"
+ },
+ {
+  "file": "terms/lead-time.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lead time"
+ },
+ {
+  "file": "terms/certification.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "certification"
+ },
+ {
+  "file": "terms/competitive.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "competitive"
+ },
+ {
+  "file": "terms/trial-order.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "trial order"
+ },
+ {
+  "file": "terms/look-forward-to.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "look forward to"
+ },
+ {
+  "file": "terms/inquiry.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inquiry"
+ },
+ {
+  "file": "terms/attached.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "attached"
+ },
+ {
+  "file": "terms/unit-price.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "unit price"
+ },
+ {
+  "file": "terms/fob.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "F O B"
+ },
+ {
+  "file": "terms/be-based-on.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "be based on"
+ },
+ {
+  "file": "terms/discount.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "discount"
+ },
+ {
+  "file": "terms/model.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "model"
+ },
+ {
+  "file": "terms/deposit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "deposit"
+ },
+ {
+  "file": "terms/certified.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "certified"
+ },
+ {
+  "file": "terms/warranty.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "warranty"
+ },
+ {
+  "file": "terms/valid.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "valid"
+ },
+ {
+  "file": "terms/feel-free-to.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "feel free to"
+ },
+ {
+  "file": "terms/frankly.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "frankly"
+ },
+ {
+  "file": "terms/target-price.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "target price"
+ },
+ {
+  "file": "terms/supplier.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "supplier"
+ },
+ {
+  "file": "terms/offer.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "offer"
+ },
+ {
+  "file": "terms/image-sensor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "image sensor"
+ },
+ {
+  "file": "terms/housing.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "housing"
+ },
+ {
+  "file": "terms/price-sensitive.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "price-sensitive"
+ },
+ {
+  "file": "terms/increase.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "increase"
+ },
+ {
+  "file": "terms/percent.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "percent"
+ },
+ {
+  "file": "terms/the-best-i-can-do.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "the best I can do"
+ },
+ {
+  "file": "terms/spare-part.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "spare part"
+ },
+ {
+  "file": "terms/get-back-to.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "get back to"
+ },
+ {
+  "file": "terms/place-the-order.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "place the order"
+ },
+ {
+  "file": "terms/sample.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sample"
+ },
+ {
+  "file": "terms/bullet-camera.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bullet camera"
+ },
+ {
+  "file": "terms/freight.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "freight"
+ },
+ {
+  "file": "terms/by-express.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "by express"
+ },
+ {
+  "file": "terms/courier-account.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "courier account"
+ },
+ {
+  "file": "terms/prepay.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "prepay"
+ },
+ {
+  "file": "terms/invoice.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "invoice"
+ },
+ {
+  "file": "terms/parcel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "parcel"
+ },
+ {
+  "file": "terms/tracking-number.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tracking number"
+ },
+ {
+  "file": "terms/ship.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ship"
+ },
+ {
+  "file": "terms/confirm.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "confirm"
+ },
+ {
+  "file": "terms/right-away.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "right away"
+ },
+ {
+  "file": "terms/payment-terms.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "payment terms"
+ },
+ {
+  "file": "terms/t-t.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "T T"
+ },
+ {
+  "file": "terms/balance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "balance"
+ },
+ {
+  "file": "terms/shipment.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shipment"
+ },
+ {
+  "file": "terms/bill-of-lading.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bill of lading"
+ },
+ {
+  "file": "terms/acceptable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "acceptable"
+ },
+ {
+  "file": "terms/goods.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "goods"
+ },
+ {
+  "file": "terms/on-board.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "on board"
+ },
+ {
+  "file": "terms/letter-of-credit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "letter of credit"
+ },
+ {
+  "file": "terms/irrevocable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "irrevocable"
+ },
+ {
+  "file": "terms/l-c-at-sight.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "L C at sight"
+ },
+ {
+  "file": "terms/currency.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "currency"
+ },
+ {
+  "file": "terms/bank-details.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bank details"
+ },
+ {
+  "file": "terms/proforma-invoice.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "proforma invoice"
+ },
+ {
+  "file": "terms/purchase-order.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "purchase order"
+ },
+ {
+  "file": "terms/as-follows.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "as follows"
+ },
+ {
+  "file": "terms/total.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "total"
+ },
+ {
+  "file": "terms/pack.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pack"
+ },
+ {
+  "file": "terms/carton.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "carton"
+ },
+ {
+  "file": "terms/pallet.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pallet"
+ },
+ {
+  "file": "terms/mark.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mark"
+ },
+ {
+  "file": "terms/delivery-date.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "delivery date"
+ },
+ {
+  "file": "terms/provided-that.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "provided that"
+ },
+ {
+  "file": "terms/production.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "production"
+ },
+ {
+  "file": "terms/approval.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "approval"
+ },
+ {
+  "file": "terms/i-m-afraid.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "I'm afraid"
+ },
+ {
+  "file": "terms/component.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "component"
+ },
+ {
+  "file": "terms/lens.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lens"
+ },
+ {
+  "file": "terms/behind-schedule.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "behind schedule"
+ },
+ {
+  "file": "terms/delay.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "delay"
+ },
+ {
+  "file": "terms/delivery.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "delivery"
+ },
+ {
+  "file": "terms/speed-up.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "speed up"
+ },
+ {
+  "file": "terms/on-time.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "on time"
+ },
+ {
+  "file": "terms/partial-shipment.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "partial shipment"
+ },
+ {
+  "file": "terms/at-your-expense.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "at your expense"
+ },
+ {
+  "file": "terms/cover-the-cost.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cover the cost"
+ },
+ {
+  "file": "terms/freight-forwarder.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "freight forwarder"
+ },
+ {
+  "file": "terms/appoint.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "appoint"
+ },
+ {
+  "file": "terms/vessel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "vessel"
+ },
+ {
+  "file": "terms/cut-off-date.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cut-off date"
+ },
+ {
+  "file": "terms/cargo.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cargo"
+ },
+ {
+  "file": "terms/in-total.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "in total"
+ },
+ {
+  "file": "terms/full-container.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "full container"
+ },
+ {
+  "file": "terms/lcl.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "L C L"
+ },
+ {
+  "file": "terms/deliver.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "deliver"
+ },
+ {
+  "file": "terms/shipping-order.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shipping order"
+ },
+ {
+  "file": "terms/customs-declaration.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "customs declaration"
+ },
+ {
+  "file": "terms/packing-list.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "packing list"
+ },
+ {
+  "file": "terms/commercial-invoice.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "commercial invoice"
+ },
+ {
+  "file": "terms/shipping-documents.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shipping documents"
+ },
+ {
+  "file": "terms/document-of-title.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "document of title"
+ },
+ {
+  "file": "terms/description.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "description"
+ },
+ {
+  "file": "terms/quantity.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "quantity"
+ },
+ {
+  "file": "terms/net-weight.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "net weight"
+ },
+ {
+  "file": "terms/gross-weight.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "gross weight"
+ },
+ {
+  "file": "terms/certificate-of-origin.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "certificate of origin"
+ },
+ {
+  "file": "terms/import-duty.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "import duty"
+ },
+ {
+  "file": "terms/hs-code.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "H S code"
+ },
+ {
+  "file": "terms/customs.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "customs"
+ },
+ {
+  "file": "terms/original.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "original"
+ },
+ {
+  "file": "terms/telex-release.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "telex release"
+ },
+ {
+  "file": "terms/customs-clearance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "customs clearance"
+ },
+ {
+  "file": "terms/blurred.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "blurred"
+ },
+ {
+  "file": "terms/batch.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "batch"
+ },
+ {
+  "file": "terms/out-of-focus.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "out of focus"
+ },
+ {
+  "file": "terms/transport.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "transport"
+ },
+ {
+  "file": "terms/responsibility.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "responsibility"
+ },
+ {
+  "file": "terms/sincerely.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sincerely"
+ },
+ {
+  "file": "terms/by-air.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "by air"
+ },
+ {
+  "file": "terms/free-of-charge.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "free of charge"
+ },
+ {
+  "file": "terms/defective.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "defective"
+ },
+ {
+  "file": "terms/inspection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inspection"
+ },
+ {
+  "file": "terms/compensation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "compensation"
+ },
+ {
+  "file": "terms/cooperation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cooperation"
+ },
+ {
+  "file": "words/good.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "good"
+ },
+ {
+  "file": "words/morning.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "morning"
+ },
+ {
+  "file": "words/i_m.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "i'm"
+ },
+ {
+  "file": "words/here.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "here"
+ },
+ {
+  "file": "words/to.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "to"
+ },
+ {
+  "file": "words/do.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "do"
+ },
+ {
+  "file": "words/the.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "the"
+ },
+ {
+  "file": "words/site.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "site"
+ },
+ {
+  "file": "words/survey.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "survey"
+ },
+ {
+  "file": "words/for.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "for"
+ },
+ {
+  "file": "words/new.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "new"
+ },
+ {
+  "file": "words/uc-cctv.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "C C T V"
+ },
+ {
+  "file": "words/system.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "system"
+ },
+ {
+  "file": "words/welcome.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "welcome"
+ },
+ {
+  "file": "words/is.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "is"
+ },
+ {
+  "file": "words/floor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "floor"
+ },
+ {
+  "file": "words/plan.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "plan"
+ },
+ {
+  "file": "words/we.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "we"
+ },
+ {
+  "file": "words/need.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "need"
+ },
+ {
+  "file": "words/cameras.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cameras"
+ },
+ {
+  "file": "words/at.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "at"
+ },
+ {
+  "file": "words/every.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "every"
+ },
+ {
+  "file": "words/entrance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "entrance"
+ },
+ {
+  "file": "words/and.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "and"
+ },
+ {
+  "file": "words/in.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "in"
+ },
+ {
+  "file": "words/parking.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "parking"
+ },
+ {
+  "file": "words/lot.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lot"
+ },
+ {
+  "file": "words/thanks.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "thanks"
+ },
+ {
+  "file": "words/where.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "where"
+ },
+ {
+  "file": "words/equipment.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "equipment"
+ },
+ {
+  "file": "words/room.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "room"
+ },
+ {
+  "file": "words/i.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "I"
+ },
+ {
+  "file": "words/check.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "check"
+ },
+ {
+  "file": "words/rack.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "rack"
+ },
+ {
+  "file": "words/space.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "space"
+ },
+ {
+  "file": "words/power.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "power"
+ },
+ {
+  "file": "words/supply.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "supply"
+ },
+ {
+  "file": "words/it_s.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "it's"
+ },
+ {
+  "file": "words/on.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "on"
+ },
+ {
+  "file": "words/second.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "second"
+ },
+ {
+  "file": "words/next.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "next"
+ },
+ {
+  "file": "words/elevator.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "elevator"
+ },
+ {
+  "file": "words/i_ll.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "i'll"
+ },
+ {
+  "file": "words/take.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "take"
+ },
+ {
+  "file": "words/you.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "you"
+ },
+ {
+  "file": "words/there.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "there"
+ },
+ {
+  "file": "words/an.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "an"
+ },
+ {
+  "file": "words/existing.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "existing"
+ },
+ {
+  "file": "words/cable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cable"
+ },
+ {
+  "file": "words/tray.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tray"
+ },
+ {
+  "file": "words/above.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "above"
+ },
+ {
+  "file": "words/ceiling.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ceiling"
+ },
+ {
+  "file": "words/or.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "or"
+ },
+ {
+  "file": "words/install.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "install"
+ },
+ {
+  "file": "words/conduit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "conduit"
+ },
+ {
+  "file": "words/a.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "a"
+ },
+ {
+  "file": "words/along.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "along"
+ },
+ {
+  "file": "words/corridor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "corridor"
+ },
+ {
+  "file": "words/but.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "but"
+ },
+ {
+  "file": "words/not.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "not"
+ },
+ {
+  "file": "words/then.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "then"
+ },
+ {
+  "file": "words/we_ll.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "we'll"
+ },
+ {
+  "file": "words/run.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "run"
+ },
+ {
+  "file": "words/wall.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "wall"
+ },
+ {
+  "file": "words/also.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "also"
+ },
+ {
+  "file": "words/measure.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "measure"
+ },
+ {
+  "file": "words/distance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "distance"
+ },
+ {
+  "file": "words/from.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "from"
+ },
+ {
+  "file": "words/each.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "each"
+ },
+ {
+  "file": "words/camera.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "camera"
+ },
+ {
+  "file": "words/switch.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "switch"
+ },
+ {
+  "file": "words/how.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "how"
+ },
+ {
+  "file": "words/long.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "long"
+ },
+ {
+  "file": "words/will.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "will"
+ },
+ {
+  "file": "words/about.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "about"
+ },
+ {
+  "file": "words/hours.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hours"
+ },
+ {
+  "file": "words/send.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "send"
+ },
+ {
+  "file": "words/report.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "report"
+ },
+ {
+  "file": "words/quotation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "quotation"
+ },
+ {
+  "file": "words/by.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "by"
+ },
+ {
+  "file": "words/friday.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "friday"
+ },
+ {
+  "file": "words/today.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "today"
+ },
+ {
+  "file": "words/are.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "are"
+ },
+ {
+  "file": "words/going.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "going"
+ },
+ {
+  "file": "words/pull.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pull"
+ },
+ {
+  "file": "words/cat6.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cat6"
+ },
+ {
+  "file": "words/telecom.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "telecom"
+ },
+ {
+  "file": "words/offices.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "offices"
+ },
+ {
+  "file": "words/third.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "third"
+ },
+ {
+  "file": "words/before.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "before"
+ },
+ {
+  "file": "words/start.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "start"
+ },
+ {
+  "file": "words/drawings.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "drawings"
+ },
+ {
+  "file": "words/confirm.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "confirm"
+ },
+ {
+  "file": "words/route.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "route"
+ },
+ {
+  "file": "words/of.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "of"
+ },
+ {
+  "file": "words/label.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "label"
+ },
+ {
+  "file": "words/both.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "both"
+ },
+ {
+  "file": "words/ends.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ends"
+ },
+ {
+  "file": "words/it.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "it"
+ },
+ {
+  "file": "words/saves.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "saves"
+ },
+ {
+  "file": "words/time.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "time"
+ },
+ {
+  "file": "words/later.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "later"
+ },
+ {
+  "file": "words/too.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "too"
+ },
+ {
+  "file": "words/hard.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hard"
+ },
+ {
+  "file": "words/bend.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bend"
+ },
+ {
+  "file": "words/sharply.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sharply"
+ },
+ {
+  "file": "words/may.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "may"
+ },
+ {
+  "file": "words/damage.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "damage"
+ },
+ {
+  "file": "words/pairs.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pairs"
+ },
+ {
+  "file": "words/inside.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inside"
+ },
+ {
+  "file": "words/keep.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "keep"
+ },
+ {
+  "file": "words/network.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "network"
+ },
+ {
+  "file": "words/cables.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cables"
+ },
+ {
+  "file": "words/least.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "least"
+ },
+ {
+  "file": "words/centimeters.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "centimeters"
+ },
+ {
+  "file": "words/away.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "away"
+ },
+ {
+  "file": "words/avoid.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "avoid"
+ },
+ {
+  "file": "words/interference.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "interference"
+ },
+ {
+  "file": "words/maximum.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "maximum"
+ },
+ {
+  "file": "words/length.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "length"
+ },
+ {
+  "file": "words/meters.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "meters"
+ },
+ {
+  "file": "words/so.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "so"
+ },
+ {
+  "file": "words/cut.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cut"
+ },
+ {
+  "file": "words/leave.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "leave"
+ },
+ {
+  "file": "words/extra.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "extra"
+ },
+ {
+  "file": "words/end.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "end"
+ },
+ {
+  "file": "words/half.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "half"
+ },
+ {
+  "file": "words/meter.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "meter"
+ },
+ {
+  "file": "words/outlet.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "outlet"
+ },
+ {
+  "file": "words/use.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "use"
+ },
+ {
+  "file": "words/ties.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ties"
+ },
+ {
+  "file": "words/fix.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fix"
+ },
+ {
+  "file": "words/tighten.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tighten"
+ },
+ {
+  "file": "words/them.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "them"
+ },
+ {
+  "file": "words/much.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "much"
+ },
+ {
+  "file": "words/when.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "when"
+ },
+ {
+  "file": "words/finish.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "finish"
+ },
+ {
+  "file": "words/clean.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "clean"
+ },
+ {
+  "file": "words/up.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "up"
+ },
+ {
+  "file": "words/work.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "work"
+ },
+ {
+  "file": "words/area.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "area"
+ },
+ {
+  "file": "words/any.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "any"
+ },
+ {
+  "file": "words/problems.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "problems"
+ },
+ {
+  "file": "words/me.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "me"
+ },
+ {
+  "file": "words/after.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "after"
+ },
+ {
+  "file": "words/pulled.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pulled"
+ },
+ {
+  "file": "words/step.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "step"
+ },
+ {
+  "file": "words/terminate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "terminate"
+ },
+ {
+  "file": "words/punch.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "punch"
+ },
+ {
+  "file": "words/down.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "down"
+ },
+ {
+  "file": "words/patch.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "patch"
+ },
+ {
+  "file": "words/panel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "panel"
+ },
+ {
+  "file": "words/following.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "following"
+ },
+ {
+  "file": "words/uc-t568b.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "T 5 6 8 B"
+ },
+ {
+  "file": "words/color.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "color"
+ },
+ {
+  "file": "words/code.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "code"
+ },
+ {
+  "file": "words/office.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "office"
+ },
+ {
+  "file": "words/keystone.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "keystone"
+ },
+ {
+  "file": "words/jack.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "jack"
+ },
+ {
+  "file": "words/snap.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "snap"
+ },
+ {
+  "file": "words/into.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "into"
+ },
+ {
+  "file": "words/faceplate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "faceplate"
+ },
+ {
+  "file": "words/untwist.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "untwist"
+ },
+ {
+  "file": "words/more.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "more"
+ },
+ {
+  "file": "words/than.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "than"
+ },
+ {
+  "file": "words/millimeters.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "millimeters"
+ },
+ {
+  "file": "words/fail.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fail"
+ },
+ {
+  "file": "words/test.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "test"
+ },
+ {
+  "file": "words/link.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "link"
+ },
+ {
+  "file": "words/with.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "with"
+ },
+ {
+  "file": "words/tester.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tester"
+ },
+ {
+  "file": "words/save.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "save"
+ },
+ {
+  "file": "words/results.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "results"
+ },
+ {
+  "file": "words/if.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "if"
+ },
+ {
+  "file": "words/fails.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fails"
+ },
+ {
+  "file": "words/termination.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "termination"
+ },
+ {
+  "file": "words/first.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "first"
+ },
+ {
+  "file": "words/most.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "most"
+ },
+ {
+  "file": "words/failures.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "failures"
+ },
+ {
+  "file": "words/caused.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "caused"
+ },
+ {
+  "file": "words/poor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "poor"
+ },
+ {
+  "file": "words/connection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "connection"
+ },
+ {
+  "file": "words/common.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "common"
+ },
+ {
+  "file": "words/mistake.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mistake"
+ },
+ {
+  "file": "words/split.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "split"
+ },
+ {
+  "file": "words/pair.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pair"
+ },
+ {
+  "file": "words/which.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "which"
+ },
+ {
+  "file": "words/passes.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "passes"
+ },
+ {
+  "file": "words/simple.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "simple"
+ },
+ {
+  "file": "words/continuity.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "continuity"
+ },
+ {
+  "file": "words/high.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "high"
+ },
+ {
+  "file": "words/speed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "speed"
+ },
+ {
+  "file": "words/finally.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "finally"
+ },
+ {
+  "file": "words/connect.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "connect"
+ },
+ {
+  "file": "words/cords.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cords"
+ },
+ {
+  "file": "words/tidy.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tidy"
+ },
+ {
+  "file": "words/all.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "all"
+ },
+ {
+  "file": "words/reports.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reports"
+ },
+ {
+  "file": "words/must.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "must"
+ },
+ {
+  "file": "words/be.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "be"
+ },
+ {
+  "file": "words/handed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "handed"
+ },
+ {
+  "file": "words/over.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "over"
+ },
+ {
+  "file": "words/client.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "client"
+ },
+ {
+  "file": "words/together.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "together"
+ },
+ {
+  "file": "words/as-built.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "as-built"
+ },
+ {
+  "file": "words/mount.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mount"
+ },
+ {
+  "file": "words/this.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "this"
+ },
+ {
+  "file": "words/dome.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "dome"
+ },
+ {
+  "file": "words/near.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "near"
+ },
+ {
+  "file": "words/main.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "main"
+ },
+ {
+  "file": "words/okay.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "okay"
+ },
+ {
+  "file": "words/should.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "should"
+ },
+ {
+  "file": "words/drill.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "drill"
+ },
+ {
+  "file": "words/holes.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "holes"
+ },
+ {
+  "file": "words/make.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "make"
+ },
+ {
+  "file": "words/sure.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sure"
+ },
+ {
+  "file": "words/enough.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "enough"
+ },
+ {
+  "file": "words/slack.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "slack"
+ },
+ {
+  "file": "words/reach.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reach"
+ },
+ {
+  "file": "words/done.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "done"
+ },
+ {
+  "file": "words/through.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "through"
+ },
+ {
+  "file": "words/shall.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shall"
+ },
+ {
+  "file": "words/crimp.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "crimp"
+ },
+ {
+  "file": "words/uc-rj45.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "R J 45"
+ },
+ {
+  "file": "words/connector.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "connector"
+ },
+ {
+  "file": "words/yes.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "yes"
+ },
+ {
+  "file": "words/plug.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "plug"
+ },
+ {
+  "file": "words/gets.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "gets"
+ },
+ {
+  "file": "words/its.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "its"
+ },
+ {
+  "file": "words/uc-poe.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "P O E"
+ },
+ {
+  "file": "words/shows.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shows"
+ },
+ {
+  "file": "words/wires.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "wires"
+ },
+ {
+  "file": "words/fixing.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fixing"
+ },
+ {
+  "file": "words/bracket.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bracket"
+ },
+ {
+  "file": "words/now.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "now"
+ },
+ {
+  "file": "words/adjust.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "adjust"
+ },
+ {
+  "file": "words/angle.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "angle"
+ },
+ {
+  "file": "words/that.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "that"
+ },
+ {
+  "file": "words/covers.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "covers"
+ },
+ {
+  "file": "words/whole.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "whole"
+ },
+ {
+  "file": "words/doorway.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "doorway"
+ },
+ {
+  "file": "words/does.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "does"
+ },
+ {
+  "file": "words/picture.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "picture"
+ },
+ {
+  "file": "words/look.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "look"
+ },
+ {
+  "file": "words/your.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "your"
+ },
+ {
+  "file": "words/phone.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "phone"
+ },
+ {
+  "file": "words/little.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "little"
+ },
+ {
+  "file": "words/tilt.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tilt"
+ },
+ {
+  "file": "words/bit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bit"
+ },
+ {
+  "file": "words/that_s.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "that's"
+ },
+ {
+  "file": "words/screws.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "screws"
+ },
+ {
+  "file": "words/once.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "once"
+ },
+ {
+  "file": "words/installed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "installed"
+ },
+ {
+  "file": "words/add.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "add"
+ },
+ {
+  "file": "words/uc-nvr.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "N V R"
+ },
+ {
+  "file": "words/give.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "give"
+ },
+ {
+  "file": "words/fixed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fixed"
+ },
+ {
+  "file": "words/uc-ip.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "I P"
+ },
+ {
+  "file": "words/address.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "address"
+ },
+ {
+  "file": "words/change.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "change"
+ },
+ {
+  "file": "words/reboot.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reboot"
+ },
+ {
+  "file": "words/log.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "log"
+ },
+ {
+  "file": "words/search.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "search"
+ },
+ {
+  "file": "words/one.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "one"
+ },
+ {
+  "file": "words/default.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "default"
+ },
+ {
+  "file": "words/password.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "password"
+ },
+ {
+  "file": "words/device.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "device"
+ },
+ {
+  "file": "words/basic.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "basic"
+ },
+ {
+  "file": "words/security.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "security"
+ },
+ {
+  "file": "words/requirement.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "requirement"
+ },
+ {
+  "file": "words/set.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "set"
+ },
+ {
+  "file": "words/recording.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "recording"
+ },
+ {
+  "file": "words/mode.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mode"
+ },
+ {
+  "file": "words/continuous.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "continuous"
+ },
+ {
+  "file": "words/entrances.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "entrances"
+ },
+ {
+  "file": "words/motion.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "motion"
+ },
+ {
+  "file": "words/detection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "detection"
+ },
+ {
+  "file": "words/storage.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "storage"
+ },
+ {
+  "file": "words/rooms.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "rooms"
+ },
+ {
+  "file": "words/date.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "date"
+ },
+ {
+  "file": "words/correct.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "correct"
+ },
+ {
+  "file": "words/because.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "because"
+ },
+ {
+  "file": "words/recordings.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "recordings"
+ },
+ {
+  "file": "words/used.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "used"
+ },
+ {
+  "file": "words/as.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "as"
+ },
+ {
+  "file": "words/evidence.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "evidence"
+ },
+ {
+  "file": "words/two.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "two"
+ },
+ {
+  "file": "words/drives.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "drives"
+ },
+ {
+  "file": "words/can.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "can"
+ },
+ {
+  "file": "words/store.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "store"
+ },
+ {
+  "file": "words/days.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "days"
+ },
+ {
+  "file": "words/video.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "video"
+ },
+ {
+  "file": "words/play.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "play"
+ },
+ {
+  "file": "words/back.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "back"
+ },
+ {
+  "file": "words/short.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "short"
+ },
+ {
+  "file": "words/everything.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "everything"
+ },
+ {
+  "file": "words/works.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "works"
+ },
+ {
+  "file": "words/write.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "write"
+ },
+ {
+  "file": "words/addresses.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "addresses"
+ },
+ {
+  "file": "words/passwords.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "passwords"
+ },
+ {
+  "file": "words/list.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "list"
+ },
+ {
+  "file": "words/client_s.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "client's"
+ },
+ {
+  "file": "words/administrator.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "administrator"
+ },
+ {
+  "file": "words/installation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "installation"
+ },
+ {
+  "file": "words/complete.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "complete"
+ },
+ {
+  "file": "words/ready.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ready"
+ },
+ {
+  "file": "words/acceptance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "acceptance"
+ },
+ {
+  "file": "words/inspection.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inspection"
+ },
+ {
+  "file": "words/during.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "during"
+ },
+ {
+  "file": "words/demonstrate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "demonstrate"
+ },
+ {
+  "file": "words/function.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "function"
+ },
+ {
+  "file": "words/listed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "listed"
+ },
+ {
+  "file": "words/contract.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "contract"
+ },
+ {
+  "file": "words/engineer.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "engineer"
+ },
+ {
+  "file": "words/quality.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "quality"
+ },
+ {
+  "file": "words/day.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "day"
+ },
+ {
+  "file": "words/night.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "night"
+ },
+ {
+  "file": "words/defects.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "defects"
+ },
+ {
+  "file": "words/found.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "found"
+ },
+ {
+  "file": "words/recorded.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "recorded"
+ },
+ {
+  "file": "words/items.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "items"
+ },
+ {
+  "file": "words/within.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "within"
+ },
+ {
+  "file": "words/working.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "working"
+ },
+ {
+  "file": "words/hand.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hand"
+ },
+ {
+  "file": "words/user.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "user"
+ },
+ {
+  "file": "words/manuals.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "manuals"
+ },
+ {
+  "file": "words/train.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "train"
+ },
+ {
+  "file": "words/staff.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "staff"
+ },
+ {
+  "file": "words/operate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "operate"
+ },
+ {
+  "file": "words/export.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "export"
+ },
+ {
+  "file": "words/warranty.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "warranty"
+ },
+ {
+  "file": "words/period.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "period"
+ },
+ {
+  "file": "words/years.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "years"
+ },
+ {
+  "file": "words/starting.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "starting"
+ },
+ {
+  "file": "words/handover.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "handover"
+ },
+ {
+  "file": "words/certificate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "certificate"
+ },
+ {
+  "file": "words/signed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "signed"
+ },
+ {
+  "file": "words/respond.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "respond"
+ },
+ {
+  "file": "words/fault.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fault"
+ },
+ {
+  "file": "words/carry.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "carry"
+ },
+ {
+  "file": "words/out.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "out"
+ },
+ {
+  "file": "words/routine.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "routine"
+ },
+ {
+  "file": "words/monday.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "monday"
+ },
+ {
+  "file": "words/month.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "month"
+ },
+ {
+  "file": "words/temperature.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "temperature"
+ },
+ {
+  "file": "words/humidity.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "humidity"
+ },
+ {
+  "file": "words/stay.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "stay"
+ },
+ {
+  "file": "words/between.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "between"
+ },
+ {
+  "file": "words/degrees.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "degrees"
+ },
+ {
+  "file": "words/indicator.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "indicator"
+ },
+ {
+  "file": "words/lights.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lights"
+ },
+ {
+  "file": "words/switches.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "switches"
+ },
+ {
+  "file": "words/servers.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "servers"
+ },
+ {
+  "file": "words/red.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "red"
+ },
+ {
+  "file": "words/orange.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "orange"
+ },
+ {
+  "file": "words/light.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "light"
+ },
+ {
+  "file": "words/usually.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "usually"
+ },
+ {
+  "file": "words/means.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "means"
+ },
+ {
+  "file": "words/uc-ups.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "U P S"
+ },
+ {
+  "file": "words/display.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "display"
+ },
+ {
+  "file": "words/batteries.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "batteries"
+ },
+ {
+  "file": "words/fully.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fully"
+ },
+ {
+  "file": "words/charged.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "charged"
+ },
+ {
+  "file": "words/agrees.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "agrees"
+ },
+ {
+  "file": "words/switching.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "switching"
+ },
+ {
+  "file": "words/off.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "off"
+ },
+ {
+  "file": "words/mains.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mains"
+ },
+ {
+  "file": "words/few.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "few"
+ },
+ {
+  "file": "words/minutes.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "minutes"
+ },
+ {
+  "file": "words/labeled.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "labeled"
+ },
+ {
+  "file": "words/no.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "no"
+ },
+ {
+  "file": "words/hanging.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hanging"
+ },
+ {
+  "file": "words/loose.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "loose"
+ },
+ {
+  "file": "words/dust.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "dust"
+ },
+ {
+  "file": "words/air.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "air"
+ },
+ {
+  "file": "words/filters.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "filters"
+ },
+ {
+  "file": "words/causes.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "causes"
+ },
+ {
+  "file": "words/overheat.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "overheat"
+ },
+ {
+  "file": "words/grounding.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "grounding"
+ },
+ {
+  "file": "words/wire.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "wire"
+ },
+ {
+  "file": "words/firmly.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "firmly"
+ },
+ {
+  "file": "words/connected.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "connected"
+ },
+ {
+  "file": "words/record.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "record"
+ },
+ {
+  "file": "words/checklist.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "checklist"
+ },
+ {
+  "file": "words/ask.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ask"
+ },
+ {
+  "file": "words/sign.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sign"
+ },
+ {
+  "file": "words/hello.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hello"
+ },
+ {
+  "file": "words/door.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "door"
+ },
+ {
+  "file": "words/server.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "server"
+ },
+ {
+  "file": "words/won_t.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "won't"
+ },
+ {
+  "file": "words/open.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "open"
+ },
+ {
+  "file": "words/card.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "card"
+ },
+ {
+  "file": "words/reader.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reader"
+ },
+ {
+  "file": "words/doesn_t.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "doesn't"
+ },
+ {
+  "file": "words/see.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "see"
+ },
+ {
+  "file": "words/completely.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "completely"
+ },
+ {
+  "file": "words/was.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "was"
+ },
+ {
+  "file": "words/fine.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fine"
+ },
+ {
+  "file": "words/yesterday.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "yesterday"
+ },
+ {
+  "file": "words/sounds.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sounds"
+ },
+ {
+  "file": "words/like.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "like"
+ },
+ {
+  "file": "words/problem.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "problem"
+ },
+ {
+  "file": "words/come.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "come"
+ },
+ {
+  "file": "words/controller.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "controller"
+ },
+ {
+  "file": "words/i_ve.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "i've"
+ },
+ {
+  "file": "words/fuse.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fuse"
+ },
+ {
+  "file": "words/has.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "has"
+ },
+ {
+  "file": "words/blown.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "blown"
+ },
+ {
+  "file": "words/our.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "our"
+ },
+ {
+  "file": "words/engineers.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "engineers"
+ },
+ {
+  "file": "words/get.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "get"
+ },
+ {
+  "file": "words/have.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "have"
+ },
+ {
+  "file": "words/spare.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "spare"
+ },
+ {
+  "file": "words/van.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "van"
+ },
+ {
+  "file": "words/replace.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "replace"
+ },
+ {
+  "file": "words/again.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "again"
+ },
+ {
+  "file": "words/measured.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "measured"
+ },
+ {
+  "file": "words/voltage.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "voltage"
+ },
+ {
+  "file": "words/multimeter.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "multimeter"
+ },
+ {
+  "file": "words/stable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "stable"
+ },
+ {
+  "file": "words/volts.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "volts"
+ },
+ {
+  "file": "words/great.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "great"
+ },
+ {
+  "file": "words/could.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "could"
+ },
+ {
+  "file": "words/service.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "service"
+ },
+ {
+  "file": "words/records.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "records"
+ },
+ {
+  "file": "words/warehouse.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "warehouse"
+ },
+ {
+  "file": "words/been.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "been"
+ },
+ {
+  "file": "words/offline.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "offline"
+ },
+ {
+  "file": "words/since.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "since"
+ },
+ {
+  "file": "words/last.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "last"
+ },
+ {
+  "file": "words/ping.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ping"
+ },
+ {
+  "file": "words/responds.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "responds"
+ },
+ {
+  "file": "words/there_s.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "there's"
+ },
+ {
+  "file": "words/reply.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reply"
+ },
+ {
+  "file": "words/port.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "port"
+ },
+ {
+  "file": "words/other.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "other"
+ },
+ {
+  "file": "words/ports.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ports"
+ },
+ {
+  "file": "words/blinking.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "blinking"
+ },
+ {
+  "file": "words/normally.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "normally"
+ },
+ {
+  "file": "words/try.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "try"
+ },
+ {
+  "file": "words/plugging.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "plugging"
+ },
+ {
+  "file": "words/another.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "another"
+ },
+ {
+  "file": "words/comes.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "comes"
+ },
+ {
+  "file": "words/faulty.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "faulty"
+ },
+ {
+  "file": "words/tried.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tried"
+ },
+ {
+  "file": "words/still.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "still"
+ },
+ {
+  "file": "words/itself.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "itself"
+ },
+ {
+  "file": "words/forklift.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "forklift"
+ },
+ {
+  "file": "words/damaged.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "damaged"
+ },
+ {
+  "file": "words/somewhere.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "somewhere"
+ },
+ {
+  "file": "words/you_re.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "you're"
+ },
+ {
+  "file": "words/right.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "right"
+ },
+ {
+  "file": "words/section.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "section"
+ },
+ {
+  "file": "words/update.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "update"
+ },
+ {
+  "file": "words/maintenance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "maintenance"
+ },
+ {
+  "file": "words/dear.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "dear"
+ },
+ {
+  "file": "words/mr.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mr"
+ },
+ {
+  "file": "words/lee.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lee"
+ },
+ {
+  "file": "words/am.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "am"
+ },
+ {
+  "file": "words/writing.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "writing"
+ },
+ {
+  "file": "words/reported.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "reported"
+ },
+ {
+  "file": "words/technician.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "technician"
+ },
+ {
+  "file": "words/arrived.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "arrived"
+ },
+ {
+  "file": "words/o_clock.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "o'clock"
+ },
+ {
+  "file": "words/were.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "were"
+ },
+ {
+  "file": "words/cause.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cause"
+ },
+ {
+  "file": "words/had.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "had"
+ },
+ {
+  "file": "words/surge.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "surge"
+ },
+ {
+  "file": "words/replaced.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "replaced"
+ },
+ {
+  "file": "words/unit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "unit"
+ },
+ {
+  "file": "words/came.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "came"
+ },
+ {
+  "file": "words/online.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "online"
+ },
+ {
+  "file": "words/lost.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lost"
+ },
+ {
+  "file": "words/except.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "except"
+ },
+ {
+  "file": "words/under.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "under"
+ },
+ {
+  "file": "words/charge.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "charge"
+ },
+ {
+  "file": "words/replacement.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "replacement"
+ },
+ {
+  "file": "words/prevent.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "prevent"
+ },
+ {
+  "file": "words/happening.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "happening"
+ },
+ {
+  "file": "words/recommend.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "recommend"
+ },
+ {
+  "file": "words/installing.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "installing"
+ },
+ {
+  "file": "words/protector.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "protector"
+ },
+ {
+  "file": "words/please.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "please"
+ },
+ {
+  "file": "words/let.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "let"
+ },
+ {
+  "file": "words/know.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "know"
+ },
+ {
+  "file": "words/would.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "would"
+ },
+ {
+  "file": "words/us.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "us"
+ },
+ {
+  "file": "words/arrange.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "arrange"
+ },
+ {
+  "file": "words/week.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "week"
+ },
+ {
+  "file": "words/apologize.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "apologize"
+ },
+ {
+  "file": "words/inconvenience.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inconvenience"
+ },
+ {
+  "file": "words/best.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "best"
+ },
+ {
+  "file": "words/regards.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "regards"
+ },
+ {
+  "file": "words/david.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "david"
+ },
+ {
+  "file": "words/chen.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "chen"
+ },
+ {
+  "file": "words/sir.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sir"
+ },
+ {
+  "file": "words/madam.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "madam"
+ },
+ {
+  "file": "words/visited.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "visited"
+ },
+ {
+  "file": "words/booth.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "booth"
+ },
+ {
+  "file": "words/exhibition.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "exhibition"
+ },
+ {
+  "file": "words/dubai.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "dubai"
+ },
+ {
+  "file": "words/distributor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "distributor"
+ },
+ {
+  "file": "words/products.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "products"
+ },
+ {
+  "file": "words/kenya.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "kenya"
+ },
+ {
+  "file": "words/inquire.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inquire"
+ },
+ {
+  "file": "words/latest.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "latest"
+ },
+ {
+  "file": "words/catalog.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "catalog"
+ },
+ {
+  "file": "words/price.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "price"
+ },
+ {
+  "file": "words/especially.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "especially"
+ },
+ {
+  "file": "words/interested.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "interested"
+ },
+ {
+  "file": "words/megapixel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "megapixel"
+ },
+ {
+  "file": "words/vision.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "vision"
+ },
+ {
+  "file": "words/quote.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "quote"
+ },
+ {
+  "file": "words/units.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "units"
+ },
+ {
+  "file": "words/tell.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tell"
+ },
+ {
+  "file": "words/ship.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "ship"
+ },
+ {
+  "file": "words/minimum.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "minimum"
+ },
+ {
+  "file": "words/order.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "order"
+ },
+ {
+  "file": "words/quantity.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "quantity"
+ },
+ {
+  "file": "words/lead.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lead"
+ },
+ {
+  "file": "words/uc-ce.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "C E"
+ },
+ {
+  "file": "words/certification.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "certification"
+ },
+ {
+  "file": "words/customers.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "customers"
+ },
+ {
+  "file": "words/often.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "often"
+ },
+ {
+  "file": "words/prices.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "prices"
+ },
+ {
+  "file": "words/competitive.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "competitive"
+ },
+ {
+  "file": "words/place.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "place"
+ },
+ {
+  "file": "words/trial.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "trial"
+ },
+ {
+  "file": "words/forward.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "forward"
+ },
+ {
+  "file": "words/james.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "james"
+ },
+ {
+  "file": "words/thank.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "thank"
+ },
+ {
+  "file": "words/inquiry.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "inquiry"
+ },
+ {
+  "file": "words/find.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "find"
+ },
+ {
+  "file": "words/attached.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "attached"
+ },
+ {
+  "file": "words/email.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "email"
+ },
+ {
+  "file": "words/uc-us.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "U S"
+ },
+ {
+  "file": "words/dollars.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "dollars"
+ },
+ {
+  "file": "words/uc-fob.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "F O B"
+ },
+ {
+  "file": "words/shenzhen.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shenzhen"
+ },
+ {
+  "file": "words/based.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "based"
+ },
+ {
+  "file": "words/larger.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "larger"
+ },
+ {
+  "file": "words/orders.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "orders"
+ },
+ {
+  "file": "words/offer.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "offer"
+ },
+ {
+  "file": "words/discount.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "discount"
+ },
+ {
+  "file": "words/per.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "per"
+ },
+ {
+  "file": "words/model.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "model"
+ },
+ {
+  "file": "words/receive.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "receive"
+ },
+ {
+  "file": "words/deposit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "deposit"
+ },
+ {
+  "file": "words/certified.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "certified"
+ },
+ {
+  "file": "words/year.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "year"
+ },
+ {
+  "file": "words/valid.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "valid"
+ },
+ {
+  "file": "words/questions.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "questions"
+ },
+ {
+  "file": "words/feel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "feel"
+ },
+ {
+  "file": "words/free.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "free"
+ },
+ {
+  "file": "words/contact.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "contact"
+ },
+ {
+  "file": "words/sarah.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sarah"
+ },
+ {
+  "file": "words/frankly.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "frankly"
+ },
+ {
+  "file": "words/higher.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "higher"
+ },
+ {
+  "file": "words/expected.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "expected"
+ },
+ {
+  "file": "words/understand.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "understand"
+ },
+ {
+  "file": "words/what.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "what"
+ },
+ {
+  "file": "words/target.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "target"
+ },
+ {
+  "file": "words/supplier.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "supplier"
+ },
+ {
+  "file": "words/offered.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "offered"
+ },
+ {
+  "file": "words/similar.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "similar"
+ },
+ {
+  "file": "words/better.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "better"
+ },
+ {
+  "file": "words/image.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "image"
+ },
+ {
+  "file": "words/sensor.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sensor"
+ },
+ {
+  "file": "words/housing.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "housing"
+ },
+ {
+  "file": "words/metal.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "metal"
+ },
+ {
+  "file": "words/plastic.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "plastic"
+ },
+ {
+  "file": "words/difference.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "difference"
+ },
+ {
+  "file": "words/market.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "market"
+ },
+ {
+  "file": "words/very.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "very"
+ },
+ {
+  "file": "words/price-sensitive.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "price-sensitive"
+ },
+ {
+  "file": "words/increase.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "increase"
+ },
+ {
+  "file": "words/percent.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "percent"
+ },
+ {
+  "file": "words/cents.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cents"
+ },
+ {
+  "file": "words/plus.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "plus"
+ },
+ {
+  "file": "words/some.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "some"
+ },
+ {
+  "file": "words/parts.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "parts"
+ },
+ {
+  "file": "words/discuss.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "discuss"
+ },
+ {
+  "file": "words/my.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "my"
+ },
+ {
+  "file": "words/boss.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "boss"
+ },
+ {
+  "file": "words/tomorrow.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tomorrow"
+ },
+ {
+  "file": "words/samples.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "samples"
+ },
+ {
+  "file": "words/course.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "course"
+ },
+ {
+  "file": "words/many.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "many"
+ },
+ {
+  "file": "words/bullet.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bullet"
+ },
+ {
+  "file": "words/pay.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pay"
+ },
+ {
+  "file": "words/freight.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "freight"
+ },
+ {
+  "file": "words/fair.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "fair"
+ },
+ {
+  "file": "words/express.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "express"
+ },
+ {
+  "file": "words/nairobi.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "nairobi"
+ },
+ {
+  "file": "words/courier.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "courier"
+ },
+ {
+  "file": "words/account.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "account"
+ },
+ {
+  "file": "words/prepay.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "prepay"
+ },
+ {
+  "file": "words/invoice.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "invoice"
+ },
+ {
+  "file": "words/parcel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "parcel"
+ },
+ {
+  "file": "words/arrive.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "arrive"
+ },
+ {
+  "file": "words/tracking.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tracking"
+ },
+ {
+  "file": "words/number.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "number"
+ },
+ {
+  "file": "words/soon.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "soon"
+ },
+ {
+  "file": "words/shipped.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shipped"
+ },
+ {
+  "file": "words/pass.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pass"
+ },
+ {
+  "file": "words/tests.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tests"
+ },
+ {
+  "file": "words/well.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "well"
+ },
+ {
+  "file": "words/let_s.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "let's"
+ },
+ {
+  "file": "words/talk.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "talk"
+ },
+ {
+  "file": "words/payment.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "payment"
+ },
+ {
+  "file": "words/terms.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "terms"
+ },
+ {
+  "file": "words/accept.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "accept"
+ },
+ {
+  "file": "words/t.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "t"
+ },
+ {
+  "file": "words/balance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "balance"
+ },
+ {
+  "file": "words/shipment.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shipment"
+ },
+ {
+  "file": "words/against.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "against"
+ },
+ {
+  "file": "words/copy.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "copy"
+ },
+ {
+  "file": "words/bill.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bill"
+ },
+ {
+  "file": "words/lading.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lading"
+ },
+ {
+  "file": "words/instead.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "instead"
+ },
+ {
+  "file": "words/acceptable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "acceptable"
+ },
+ {
+  "file": "words/goods.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "goods"
+ },
+ {
+  "file": "words/board.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "board"
+ },
+ {
+  "file": "words/letter.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "letter"
+ },
+ {
+  "file": "words/credit.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "credit"
+ },
+ {
+  "file": "words/irrevocable.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "irrevocable"
+ },
+ {
+  "file": "words/l.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "l"
+ },
+ {
+  "file": "words/c.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "c"
+ },
+ {
+  "file": "words/sight.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sight"
+ },
+ {
+  "file": "words/currency.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "currency"
+ },
+ {
+  "file": "words/prefer.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "prefer"
+ },
+ {
+  "file": "words/put.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "put"
+ },
+ {
+  "file": "words/bank.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bank"
+ },
+ {
+  "file": "words/details.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "details"
+ },
+ {
+  "file": "words/proforma.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "proforma"
+ },
+ {
+  "file": "words/purchase.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "purchase"
+ },
+ {
+  "file": "words/pleased.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pleased"
+ },
+ {
+  "file": "words/follows.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "follows"
+ },
+ {
+  "file": "words/total.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "total"
+ },
+ {
+  "file": "words/packed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "packed"
+ },
+ {
+  "file": "words/cartons.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cartons"
+ },
+ {
+  "file": "words/pallets.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pallets"
+ },
+ {
+  "file": "words/carton.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "carton"
+ },
+ {
+  "file": "words/marked.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "marked"
+ },
+ {
+  "file": "words/company.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "company"
+ },
+ {
+  "file": "words/name.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "name"
+ },
+ {
+  "file": "words/delivery.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "delivery"
+ },
+ {
+  "file": "words/april.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "april"
+ },
+ {
+  "file": "words/provided.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "provided"
+ },
+ {
+  "file": "words/march.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "march"
+ },
+ {
+  "file": "words/production.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "production"
+ },
+ {
+  "file": "words/immediately.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "immediately"
+ },
+ {
+  "file": "words/photos.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "photos"
+ },
+ {
+  "file": "words/approval.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "approval"
+ },
+ {
+  "file": "words/trust.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "trust"
+ },
+ {
+  "file": "words/success.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "success"
+ },
+ {
+  "file": "words/afraid.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "afraid"
+ },
+ {
+  "file": "words/bad.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "bad"
+ },
+ {
+  "file": "words/news.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "news"
+ },
+ {
+  "file": "words/oh.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "oh"
+ },
+ {
+  "file": "words/what_s.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "what's"
+ },
+ {
+  "file": "words/component.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "component"
+ },
+ {
+  "file": "words/suppliers.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "suppliers"
+ },
+ {
+  "file": "words/delivered.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "delivered"
+ },
+ {
+  "file": "words/lenses.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lenses"
+ },
+ {
+  "file": "words/late.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "late"
+ },
+ {
+  "file": "words/behind.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "behind"
+ },
+ {
+  "file": "words/schedule.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "schedule"
+ },
+ {
+  "file": "words/delay.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "delay"
+ },
+ {
+  "file": "words/promised.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "promised"
+ },
+ {
+  "file": "words/way.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "way"
+ },
+ {
+  "file": "words/things.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "things"
+ },
+ {
+  "file": "words/rest.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "rest"
+ },
+ {
+  "file": "words/partial.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "partial"
+ },
+ {
+  "file": "words/expense.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "expense"
+ },
+ {
+  "file": "words/agreed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "agreed"
+ },
+ {
+  "file": "words/cover.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cover"
+ },
+ {
+  "file": "words/cost.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cost"
+ },
+ {
+  "file": "words/sorry.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sorry"
+ },
+ {
+  "file": "words/trouble.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "trouble"
+ },
+ {
+  "file": "words/calling.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "calling"
+ },
+ {
+  "file": "words/forwarder.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "forwarder"
+ },
+ {
+  "file": "words/appointed.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "appointed"
+ },
+ {
+  "file": "words/customer.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "customer"
+ },
+ {
+  "file": "words/vessel.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "vessel"
+ },
+ {
+  "file": "words/mombasa.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "mombasa"
+ },
+ {
+  "file": "words/leaving.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "leaving"
+ },
+ {
+  "file": "words/cut-off.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cut-off"
+ },
+ {
+  "file": "words/cargo.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cargo"
+ },
+ {
+  "file": "words/kilograms.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "kilograms"
+ },
+ {
+  "file": "words/less.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "less"
+ },
+ {
+  "file": "words/full.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "full"
+ },
+ {
+  "file": "words/container.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "container"
+ },
+ {
+  "file": "words/go.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "go"
+ },
+ {
+  "file": "words/uc-lcl.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "L C L"
+ },
+ {
+  "file": "words/deliver.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "deliver"
+ },
+ {
+  "file": "words/yantian.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "yantian"
+ },
+ {
+  "file": "words/shipping.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "shipping"
+ },
+ {
+  "file": "words/who.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "who"
+ },
+ {
+  "file": "words/handles.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "handles"
+ },
+ {
+  "file": "words/customs.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "customs"
+ },
+ {
+  "file": "words/declaration.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "declaration"
+ },
+ {
+  "file": "words/packing.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "packing"
+ },
+ {
+  "file": "words/commercial.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "commercial"
+ },
+ {
+  "file": "words/seller.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "seller"
+ },
+ {
+  "file": "words/prepare.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "prepare"
+ },
+ {
+  "file": "words/documents.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "documents"
+ },
+ {
+  "file": "words/buyer.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "buyer"
+ },
+ {
+  "file": "words/important.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "important"
+ },
+ {
+  "file": "words/document.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "document"
+ },
+ {
+  "file": "words/title.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "title"
+ },
+ {
+  "file": "words/description.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "description"
+ },
+ {
+  "file": "words/value.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "value"
+ },
+ {
+  "file": "words/gives.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "gives"
+ },
+ {
+  "file": "words/net.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "net"
+ },
+ {
+  "file": "words/weight.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "weight"
+ },
+ {
+  "file": "words/gross.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "gross"
+ },
+ {
+  "file": "words/countries.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "countries"
+ },
+ {
+  "file": "words/require.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "require"
+ },
+ {
+  "file": "words/origin.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "origin"
+ },
+ {
+  "file": "words/decide.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "decide"
+ },
+ {
+  "file": "words/rate.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "rate"
+ },
+ {
+  "file": "words/import.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "import"
+ },
+ {
+  "file": "words/duty.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "duty"
+ },
+ {
+  "file": "words/uc-hs.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "HS"
+ },
+ {
+  "file": "words/held.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "held"
+ },
+ {
+  "file": "words/needs.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "needs"
+ },
+ {
+  "file": "words/original.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "original"
+ },
+ {
+  "file": "words/pick.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "pick"
+ },
+ {
+  "file": "words/either.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "either"
+ },
+ {
+  "file": "words/sends.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sends"
+ },
+ {
+  "file": "words/originals.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "originals"
+ },
+ {
+  "file": "words/arranges.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "arranges"
+ },
+ {
+  "file": "words/telex.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "telex"
+ },
+ {
+  "file": "words/release.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "release"
+ },
+ {
+  "file": "words/even.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "even"
+ },
+ {
+  "file": "words/small.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "small"
+ },
+ {
+  "file": "words/clearance.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "clearance"
+ },
+ {
+  "file": "words/money.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "money"
+ },
+ {
+  "file": "words/hear.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hear"
+ },
+ {
+  "file": "words/blurred.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "blurred"
+ },
+ {
+  "file": "words/tested.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tested"
+ },
+ {
+  "file": "words/same.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "same"
+ },
+ {
+  "file": "words/batch.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "batch"
+ },
+ {
+  "file": "words/lens.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "lens"
+ },
+ {
+  "file": "words/tightened.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "tightened"
+ },
+ {
+  "file": "words/properly.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "properly"
+ },
+ {
+  "file": "words/went.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "went"
+ },
+ {
+  "file": "words/focus.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "focus"
+ },
+ {
+  "file": "words/transport.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "transport"
+ },
+ {
+  "file": "words/clearly.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "clearly"
+ },
+ {
+  "file": "words/responsibility.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "responsibility"
+ },
+ {
+  "file": "words/sincerely.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "sincerely"
+ },
+ {
+  "file": "words/return.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "return"
+ },
+ {
+  "file": "words/defective.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "defective"
+ },
+ {
+  "file": "words/added.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "added"
+ },
+ {
+  "file": "words/happen.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "happen"
+ },
+ {
+  "file": "words/compensation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "compensation"
+ },
+ {
+  "file": "words/business.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "business"
+ },
+ {
+  "file": "words/hope.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "hope"
+ },
+ {
+  "file": "words/continue.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "continue"
+ },
+ {
+  "file": "words/cooperation.m4a",
+  "voice": "af_heart",
+  "lang": "en-us",
+  "speed": 0.9,
+  "text": "cooperation"
+ }
+]

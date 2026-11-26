@@ -1,0 +1,53 @@
+id: elv-06
+cat: elv
+kind: 项目说明
+title: Acceptance and Handover
+title_zh: 验收与移交
+scene: 项目经理向客户说明验收、整改、移交和质保的安排。
+voice: bm_george
+
+== text
+The installation is complete, and the system is ready for the acceptance inspection.
+安装已经完成，系统已具备验收条件。
+
+During the inspection, we will demonstrate every function listed in the contract.
+验收过程中，我们将演示合同中列出的每一项功能。
+
+Your engineer will check the picture quality of each camera, both day and night.
+贵方的工程师将检查每台摄像机白天和夜间的画面质量。
+
+Any defects found during the inspection will be recorded on a punch list.
+验收中发现的任何缺陷都会记录在整改清单上。
+
+We will fix all the items on the punch list within 7 working days.
+我们将在 7 个工作日内完成清单上所有项目的整改。
+
+After that, we will hand over the as-built drawings, test reports, and user manuals.
+之后，我们将移交竣工图、测试报告和用户手册。
+
+We will also train your staff to operate the system and export video.
+我们还将培训贵方员工操作系统和导出录像。
+
+The warranty period is 2 years, starting from the date the handover certificate is signed.
+质保期为两年，自移交证书签署之日起计算。
+
+During the warranty period, we will respond to any fault within 4 hours.
+质保期内，我们将在 4 小时内响应任何故障。
+
+== terms
+installation = 安装
+acceptance inspection = 验收
+demonstrate = 演示
+contract = 合同
+picture quality = 画面质量
+defect | defects = 缺陷
+punch list = 整改清单；尾项清单
+working day | working days = 工作日
+hand over = 移交
+user manual | user manuals = 用户手册
+train = 培训
+export = 导出
+warranty period = 质保期
+handover certificate = 移交证书
+respond = 响应
+fault = 故障

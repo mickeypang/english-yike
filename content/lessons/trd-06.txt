@@ -1,0 +1,52 @@
+id: trd-06
+cat: trd
+kind: 邮件
+title: Confirming the Order
+title_zh: 确认订单
+scene: Sarah 收到 James 的采购订单后，回邮件确认订单细节并附上形式发票。
+voice: af_heart
+
+== text
+Dear James, thank you for your purchase order. We are pleased to confirm it as follows.
+James 您好，感谢您的采购订单。我们很高兴确认如下。
+
+The order is for 800 dome cameras at 27 US dollars each, for a total of 21,600 US dollars.
+订单为 800 台半球摄像机，每台 27 美元，总金额 21,600 美元。
+
+The price is FOB Shenzhen, and the goods will be packed in export cartons on pallets.
+价格为 FOB 深圳，货物将用出口纸箱包装并打托盘。
+
+Each carton will be marked with your company name and the order number.
+每个纸箱上都会标明贵公司名称和订单号。
+
+The delivery date is April 20, provided that we receive your deposit by March 30.
+交货日期为 4 月 20 日，前提是我们在 3 月 30 日之前收到贵方的定金。
+
+Please check the attached proforma invoice, sign it, and send it back to us.
+请核对随附的形式发票，签字后回传给我们。
+
+Once we receive the deposit, we will start production immediately.
+一收到定金，我们就立即开始生产。
+
+We will send you photos of the goods before shipment for your approval.
+发货前我们会把货物的照片发给您确认。
+
+Thank you for your trust. We will do our best to make this first order a success.
+感谢您的信任。我们会尽全力把这第一单做好。
+
+== terms
+purchase order = 采购订单（PO）
+confirm = 确认
+as follows = 如下
+total = 总额；合计
+pack | packed = 包装
+carton | cartons = 纸箱
+pallet | pallets = 托盘
+mark | marked = 标记；刷唛头
+delivery date = 交货日期
+provided that = 前提是；只要
+deposit = 定金；预付款
+proforma invoice = 形式发票
+production = 生产
+shipment = 发货；装运
+approval = 确认；批准

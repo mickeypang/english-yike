@@ -1,0 +1,56 @@
+id: trd-10
+cat: trd
+kind: 邮件
+title: Handling a Complaint
+title_zh: 处理客诉
+scene: James 收货后发现有 12 台摄像机画面模糊，发来投诉。Sarah 回信说明原因并给出解决方案。
+voice: af_heart
+
+== text
+Dear James, thank you for your email and the photos. I am sorry to hear that 12 cameras have a blurred image.
+James 您好，感谢您的邮件和照片。得知有 12 台摄像机画面模糊，我深感抱歉。
+
+Our engineers have tested other cameras from the same batch and found the cause.
+我们的工程师测试了同一批次的其他摄像机，并找到了原因。
+
+The lens in some units was not tightened properly, so it went out of focus during transport.
+部分产品的镜头没有拧紧到位，所以在运输过程中失焦了。
+
+This is clearly our responsibility, and we sincerely apologize for it.
+这显然是我们的责任，我们对此深表歉意。
+
+We will send you 12 replacement cameras by air this week, free of charge.
+本周我们将空运 12 台替换的摄像机给您，费用全免。
+
+You do not need to return the defective units. Please keep them for spare parts.
+有问题的产品不需要退回，请留作备件使用。
+
+We have also added an extra inspection step to make sure this does not happen again.
+我们还增加了一道检验工序，以确保此类问题不再发生。
+
+As compensation, we would like to offer you a 2 percent discount on your next order.
+作为补偿，我们愿意在您的下一笔订单上给予 2% 的折扣。
+
+We value your business and hope to continue our cooperation for many years. Best regards, Sarah.
+我们非常重视与您的合作，希望今后能长期合作下去。此致敬礼，Sarah。
+
+== terms
+blurred = 模糊的
+batch = 批次
+cause = 原因
+lens = 镜头
+tighten | tightened = 拧紧
+out of focus = 失焦；对焦不准
+transport = 运输
+responsibility = 责任
+sincerely = 真诚地
+apologize = 道歉
+replacement = 替换品；更换
+by air = 空运
+free of charge = 免费
+defective = 有缺陷的
+spare part | spare parts = 备件
+inspection = 检验
+compensation = 补偿；赔偿
+discount = 折扣
+cooperation = 合作

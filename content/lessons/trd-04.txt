@@ -1,0 +1,52 @@
+id: trd-04
+cat: trd
+kind: 对话
+title: Asking for Samples
+title_zh: 索取样品
+scene: 下单之前，James 想先拿样品测试，和 Sarah 商量样品费用和寄送方式。
+roles: A=买家 James, B=卖家 Sarah
+voice: A=bm_george, B=af_heart
+
+== text
+A: Before we place the order, we would like to test some samples.
+在下单之前，我们想先测试一些样品。
+
+B: Of course. How many samples do you need?
+当然可以。你们需要多少样品？
+
+A: Two dome cameras and one bullet camera. Are the samples free?
+两台半球摄像机和一台枪式摄像机。样品是免费的吗？
+
+B: The samples are free, but we ask new customers to pay the freight.
+样品是免费的，不过我们要求新客户承担运费。
+
+A: That's fair. Please send them by express to our office in Nairobi.
+这很合理。请用快递寄到我们在内罗毕的办公室。
+
+B: Sure. Do you have a courier account, or shall we prepay the freight and add it to the invoice?
+好的。你们有快递账号吗？还是由我们预付运费，再加到发票里？
+
+A: Please prepay it. How long will the parcel take to arrive?
+请预付吧。包裹多久能到？
+
+B: About 5 working days. I'll send you the tracking number as soon as it is shipped.
+大约 5 个工作日。一发货我就把运单号发给你。
+
+A: Great. If the samples pass our tests, we will confirm the order right away.
+太好了。如果样品通过我们的测试，我们会马上确认订单。
+
+== terms
+place the order = 下订单
+sample | samples = 样品
+bullet camera = 枪式摄像机
+freight = 运费
+by express = 用快递
+courier account = 快递账号
+prepay = 预付
+invoice = 发票
+parcel = 包裹
+working day | working days = 工作日
+tracking number = 运单号；追踪号
+ship | shipped = 发货；运送
+confirm = 确认
+right away = 马上；立刻

@@ -1,0 +1,52 @@
+id: elv-08
+cat: elv
+kind: 对话
+title: The Card Reader Is Dead
+title_zh: 读卡器没反应了
+scene: 客户打电话报修机房门禁，技术员上门排查并修复。
+roles: A=技术员, B=客户
+voice: A=bm_george, B=af_heart
+
+== text
+B: Hello, the door to the server room won't open. The card reader doesn't respond at all.
+你好，机房的门打不开了。读卡器完全没有反应。
+
+A: I see. Is the light on the reader on, or is it completely off?
+明白了。读卡器上的指示灯是亮着的，还是完全不亮？
+
+B: It's completely off. It was working fine yesterday.
+完全不亮。昨天还好好的。
+
+A: It sounds like a power problem. I'll come over and check the power supply of the controller.
+听起来像是电源问题。我过去检查一下控制器的电源。
+
+A: I've found the fault. The fuse in the power supply has blown, so the reader has no power.
+我找到故障了。电源里的保险丝烧断了，所以读卡器没有电。
+
+B: Can you fix it today? Our engineers need to get into the room.
+今天能修好吗？我们的工程师需要进机房。
+
+A: Yes. I have a spare fuse in the van. It will take about 20 minutes to replace it.
+可以。我车上有备用保险丝。更换大约需要 20 分钟。
+
+A: It's working again. I also measured the voltage with a multimeter, and it is stable at 12 volts.
+恢复正常了。我还用万用表测了电压，稳定在 12 伏。
+
+B: Great. Could you write a short service report for our records?
+太好了。能给我们写一份简短的维修报告存档吗？
+
+== terms
+server room = 服务器机房
+card reader = 读卡器
+respond = 响应；有反应
+power supply = 电源
+controller = 控制器
+fault = 故障
+fuse = 保险丝
+blow | has blown = （保险丝）烧断
+spare = 备用的
+replace = 更换
+voltage = 电压
+multimeter = 万用表
+stable = 稳定的
+service report = 维修报告

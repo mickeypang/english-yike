@@ -1,0 +1,52 @@
+id: elv-03
+cat: elv
+kind: 工艺说明
+title: Terminating and Testing
+title_zh: 端接与测试
+scene: 线缆敷设完成之后的端接和测试流程。
+voice: af_heart
+
+== text
+After the cables are pulled, the next step is to terminate them at both ends.
+线缆敷设完成后，下一步是在两端进行端接。
+
+At the rack end, we punch down each cable on the patch panel, following the T568B color code.
+在机柜一端，我们按照 T568B 线序把每根线打在配线架上。
+
+At the office end, we terminate the cable on a keystone jack and snap it into the faceplate.
+在办公室一端，我们把线缆端接到信息模块上，再把模块卡进面板。
+
+Do not untwist the pairs more than 13 millimeters, or the cable may fail the test.
+线对解开的长度不要超过 13 毫米，否则线缆可能通不过测试。
+
+Then we test every link with a cable tester and save the results.
+然后我们用测线仪测试每一条链路，并保存测试结果。
+
+If a link fails, check the termination first. Most failures are caused by a poor connection.
+如果某条链路测试不通过，先检查端接。大多数故障都是接触不良造成的。
+
+A common mistake is a split pair, which passes a simple continuity test but fails at high speed.
+一个常见的错误是串绕，它能通过简单的通断测试，但在高速传输时会出问题。
+
+Finally, connect the patch panel to the switch with patch cords and tidy up the rack.
+最后，用跳线把配线架和交换机连接起来，并把机柜整理整齐。
+
+All test reports must be handed over to the client together with the as-built drawings.
+所有测试报告必须连同竣工图一起移交给客户。
+
+== terms
+terminate = 端接
+punch down = 打线
+patch panel = 配线架
+color code = 色标；线序
+keystone jack = 信息模块
+faceplate = 面板
+untwist = 解开（绞合的线对）
+cable tester = 测线仪
+link = 链路
+termination = 端接（处）
+poor connection = 接触不良
+split pair = 串绕（线对错接）
+continuity test = 通断测试
+patch cord | patch cords = 跳线
+as-built drawings = 竣工图

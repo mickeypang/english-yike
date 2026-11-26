@@ -1,0 +1,51 @@
+id: trd-07
+cat: trd
+kind: 对话
+title: A Production Delay
+title_zh: 交期延误
+scene: 生产出了状况，Sarah 打电话向 James 说明延误，并商量补救办法。
+roles: A=买家 James, B=卖家 Sarah
+voice: A=bm_george, B=af_heart
+
+== text
+B: Hello James, this is Sarah. I'm afraid I have some bad news about your order.
+你好 James，我是 Sarah。很抱歉，关于你们的订单我有个坏消息。
+
+A: Oh. What's the problem?
+哦，出什么问题了？
+
+B: One of our component suppliers delivered the lenses late, so production is behind schedule.
+我们的一家元器件供应商镜头交货晚了，所以生产进度落后了。
+
+A: How long is the delay? We promised our customers delivery by the end of May.
+要延误多久？我们已经答应客户在 5 月底之前交货。
+
+B: About one week. The new delivery date will be April 27 instead of April 20.
+大约一周。新的交货日期是 4 月 27 日，而不是 4 月 20 日。
+
+A: That's a problem for us. Is there any way to speed things up?
+这对我们来说是个问题。有没有办法加快一些？
+
+B: We can ship 400 units on time and the rest a week later, if partial shipment is acceptable.
+如果可以接受分批发货，我们可以按时先发 400 台，剩下的晚一周发。
+
+A: That works, but the extra freight should be at your expense.
+这样可以，但多出来的运费应该由你们承担。
+
+B: Agreed. We'll cover the extra cost, and I'm very sorry for the trouble.
+同意。额外的费用我们来承担，给你们添麻烦了，非常抱歉。
+
+== terms
+I'm afraid = 很抱歉；恐怕
+component = 元器件；零部件
+lens | lenses = 镜头
+behind schedule = 进度落后
+delay = 延误
+delivery = 交货
+speed up | speed things up = 加快
+on time = 按时
+partial shipment = 分批发货；分批装运
+acceptable = 可以接受的
+freight = 运费
+at your expense = 由你方承担费用
+cover the cost | cover the extra cost = 承担费用

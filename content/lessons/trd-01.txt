@@ -1,0 +1,54 @@
+id: trd-01
+cat: trd
+kind: 邮件
+title: An Inquiry Email
+title_zh: 询盘邮件
+scene: 肯尼亚的安防产品经销商 James 在展会上看到一家深圳厂商，回去后发来第一封询盘邮件。
+voice: bm_george
+
+== text
+Dear Sir or Madam, we visited your booth at the security exhibition in Dubai last month.
+尊敬的先生/女士，上个月我们在迪拜的安防展上参观了贵公司的展位。
+
+We are a distributor of security products in Kenya, and I am writing to inquire about your IP cameras.
+我们是肯尼亚的一家安防产品经销商，我写这封邮件是想咨询贵公司的网络摄像机。
+
+Could you please send us your latest catalog and price list?
+能否请您把最新的产品目录和价格表发给我们？
+
+We are especially interested in 4-megapixel dome cameras with night vision.
+我们对带夜视功能的 400 万像素半球摄像机尤其感兴趣。
+
+Please quote your best price for 500 units, and tell us which port you ship from.
+请按 500 台的数量报最优惠的价格，并告知贵方从哪个港口发货。
+
+We would also like to know your minimum order quantity and lead time.
+我们还想了解贵方的最小起订量和交货期。
+
+Do your products have CE certification? Our customers often ask for it.
+贵方的产品有 CE 认证吗？我们的客户经常要求这一点。
+
+If your prices are competitive, we plan to place a trial order next month.
+如果贵方的价格有竞争力，我们计划下个月下一个试订单。
+
+We look forward to your reply. Best regards, James.
+期待您的回复。此致敬礼，James。
+
+== terms
+booth = 展位
+exhibition = 展览会；展会
+distributor = 经销商
+inquire = 询问；询价
+catalog = 产品目录
+price list = 价格表
+megapixel | 4-megapixel = 百万像素
+night vision = 夜视
+quote = 报价
+unit | units = 台；件（计量单位）
+port = 港口
+minimum order quantity = 最小起订量（MOQ）
+lead time = 交货期；生产周期
+certification = 认证
+competitive = 有竞争力的
+trial order = 试订单
+look forward to = 期待

@@ -1,0 +1,55 @@
+id: elv-10
+cat: elv
+kind: 邮件
+title: A Fault Report Email
+title_zh: 故障报告邮件
+scene: 维保主管给客户写邮件，通报摄像机故障的原因、处理结果和改进建议。
+voice: bm_george
+
+== text
+Dear Mr. Lee, I am writing to update you on the camera fault you reported this morning.
+李先生您好，我写这封邮件是向您通报今天上午您报修的摄像机故障的处理情况。
+
+Our technician arrived on site at 10 o'clock and found that 4 cameras on the first floor were offline.
+我们的技术员 10 点到达现场，发现一楼有 4 台摄像机离线。
+
+The cause was a PoE switch in the telecom room, which had been damaged by a power surge.
+原因是弱电间里的一台 PoE 交换机被电涌损坏了。
+
+We replaced the switch with a spare unit, and all 4 cameras came back online at 11:30.
+我们用一台备机更换了这台交换机，4 台摄像机在 11:30 全部恢复在线。
+
+No recordings were lost, except for the 90 minutes when the cameras were down.
+除了摄像机停机的那 90 分钟以外，没有录像丢失。
+
+The damaged switch is still under warranty, so there will be no charge for the replacement.
+损坏的交换机仍在保修期内，所以这次更换不收取费用。
+
+To prevent this from happening again, we recommend installing a surge protector in the telecom room.
+为了防止此类情况再次发生，我们建议在弱电间加装浪涌保护器。
+
+Please let me know if you would like us to arrange this work next week.
+如果您希望我们下周安排这项工作，请告诉我。
+
+We apologize for the inconvenience. Best regards, David Chen.
+给您带来不便，我们深表歉意。此致敬礼，陈大卫。
+
+== terms
+update = 通报最新情况；更新
+technician = 技术员
+on site = 在现场
+offline = 离线
+cause = 原因
+power surge = 电涌；浪涌
+spare unit = 备机；备件
+come back online | came back online = 恢复在线
+down = 停机；不工作
+under warranty = 在保修期内
+charge = 费用；收费
+replacement = 更换；替换品
+prevent = 防止
+recommend = 建议
+surge protector = 浪涌保护器
+arrange = 安排
+apologize = 道歉
+inconvenience = 不便

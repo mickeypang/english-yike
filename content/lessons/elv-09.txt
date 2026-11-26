@@ -1,0 +1,51 @@
+id: elv-09
+cat: elv
+kind: 对话
+title: A Camera Goes Offline
+title_zh: 摄像机离线了
+scene: 现场人员发现一台摄像机离线，与远程支持工程师通话，一步步排查。
+roles: A=现场人员, B=远程支持
+voice: A=af_heart, B=bm_george
+
+== text
+A: Camera 12 in the warehouse has been offline since last night. Can you take a look?
+仓库的 12 号摄像机从昨晚开始就离线了。你能看一下吗？
+
+B: Sure. First I'll ping its IP address from the NVR to see if it responds.
+好的。我先从录像机上 ping 一下它的 IP 地址，看有没有响应。
+
+B: There's no reply. Is the link light on the switch port on?
+没有回应。交换机端口上的链路指示灯亮吗？
+
+A: No, the port light is off, but the other ports are blinking normally.
+不亮，这个端口的灯是灭的，不过其他端口都在正常闪烁。
+
+B: Then try plugging the cable into another port. If the light comes on, the port is faulty.
+那你试着把网线插到另一个端口上。如果灯亮了，就说明原来的端口坏了。
+
+A: I tried. It's still off, so the problem must be the cable or the camera itself.
+我试过了，还是不亮，所以问题一定出在线缆或者摄像机本身。
+
+B: Test the cable with the tester. A forklift may have damaged it somewhere along the wall.
+用测线仪测一下线缆。可能是叉车在墙边某个地方把它碰坏了。
+
+A: You're right. Wires 3 and 6 are open. I'll replace that section of cable.
+你说得对。3 号线和 6 号线断路了。我来更换那一段线缆。
+
+B: Good. After that, check the picture and update the maintenance log.
+好的。换完之后检查一下画面，并更新维护日志。
+
+== terms
+warehouse = 仓库
+offline = 离线
+ping = 用 ping 命令测试连通性
+reply = 回应；应答
+link light = 链路指示灯
+port = 端口
+blink | blinking = 闪烁
+faulty = 有故障的
+forklift = 叉车
+damage | damaged = 损坏
+open = 断路；开路
+section = 一段
+maintenance log = 维护日志
